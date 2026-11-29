@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T08:46:15.875468+00:00",
-  "total_unique": 637,
+  "last_updated": "2026-11-29T08:30:27.018129+00:00",
+  "total_unique": 639,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -17703,6 +17703,59 @@
       "score": 30,
       "score_breakdown": {
         "location": 20,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-164671",
+      "name": "Senior Front-End Engineer (Next.js/React) - Real Estate",
+      "company": "Truelogic",
+      "url": "https://jobicy.com/jobs/164671-senior-front-end-engineer-next-js-react-real-estate-2",
+      "source": "Jobicy",
+      "location": "Mexico",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based&hellip;",
+      "date_posted": "2026-11-28",
+      "age_days": 1,
+      "date_found": "2026-11-29",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "nextjs": 15,
+        "location": 20,
+        "fresh": 15,
+        "founding": 10,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-197598986",
+      "name": "Frontend Developer: COSMICMRI TechnologiesHouston, United StatesVue-firstFrontendremotefull-timesenior9 days ago",
+      "company": "Logo of MRI Technologies",
+      "url": "https://vuejobs.com/jobs/mri-technologies-frontend-developer-cosmic",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-11-29",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
         "vue_only": -20
       },
       "is_new": true
