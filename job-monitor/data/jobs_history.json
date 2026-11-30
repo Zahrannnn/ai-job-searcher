@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T08:30:27.018129+00:00",
-  "total_unique": 639,
+  "last_updated": "2026-11-30T09:39:38.759179+00:00",
+  "total_unique": 640,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -17756,6 +17756,28 @@
       "score_breakdown": {
         "location": 20,
         "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-2166171072",
+      "name": "【Engineer】フロントエンドエンジニア テックリード株式会社LITALICOTokyo, JapanVue-firstNuxt.jsFrontendremoteon-sitefull-time¥6-8M/yr12 days ago",
+      "company": "Logo of 株式会社LITALICO",
+      "url": "https://vuejobs.com/jobs/litalico-engineer",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-11-30",
+      "score": 30,
+      "score_breakdown": {
+        "location": 20,
         "vue_only": -20
       },
       "is_new": true
