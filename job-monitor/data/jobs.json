@@ -1,34 +1,60 @@
 {
-  "last_run": "2026-11-30T09:39:38.754043+00:00",
-  "total_items": 6,
-  "new_count": 1,
+  "last_run": "2026-12-01T17:11:23.806850+00:00",
+  "total_items": 9,
+  "new_count": 3,
   "items": [
     {
-      "id": "jobicy-158070",
-      "name": "Senior React Native Engineer (Expo & TypeScript)",
-      "company": "Oowlish Technology",
-      "url": "https://jobicy.com/jobs/158070-senior-react-native-engineer-expo-typescript",
-      "source": "Jobicy",
-      "location": "Argentina,  Brazil,  Mexico",
+      "id": "remotive-2091165",
+      "name": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "source": "Remotive",
+      "location": "Worldwide",
       "workplace": "Remote",
-      "job_type": "",
-      "experience_years": "Senior",
+      "experience_years": "",
       "skills": [
-        "Software Engineering",
-        "Full-Time"
+        "admin",
+        "api",
+        "AWS",
+        "backend",
+        "cloud",
+        "docker",
+        "frontend",
+        "fullstack",
+        "javascript",
+        "react",
+        "security",
+        "UI/UX",
+        "AI/ML",
+        "automation",
+        "documentation",
+        "healthcare",
+        "Typescript ",
+        "web applications",
+        "SOLID",
+        "JSON",
+        "serverless",
+        "next.js",
+        "github",
+        "REST",
+        "mental health",
+        "BaaS",
+        "datadog"
       ],
-      "salary": "",
-      "description_excerpt": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work&hellip;",
-      "date_posted": "2026-11-30",
-      "age_days": 0,
-      "date_found": "2026-11-30",
+      "salary": "$3.5k–$5k/month",
+      "description_excerpt": "<p dir=\"ltr\" style=\"line-height: 1.3800000000000001; margin-top: 12pt; margin-bottom: 12pt;\"><span style=\"color: #000000; background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;\">We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental healt",
+      "date_posted": "2026-11-29",
+      "age_days": 2,
+      "date_found": "2026-12-01",
       "score": 100,
       "score_breakdown": {
         "react": 25,
+        "nextjs": 15,
         "typescript": 10,
         "location": 20,
         "fresh": 15,
-        "senior_ic": 5
+        "ai": 10,
+        "salary": 5
       },
       "is_new": false
     },
@@ -46,8 +72,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-11-25",
-      "age_days": 5,
-      "date_found": "2026-11-30",
+      "age_days": 6,
+      "date_found": "2026-12-01",
       "score": 90,
       "score_breakdown": {
         "react": 25,
@@ -56,6 +82,57 @@
         "senior_ic": 5
       },
       "is_new": false
+    },
+    {
+      "id": "linkedin-4494869393",
+      "name": "Sr. React Native Developer-- [Hybrid].",
+      "company": "Fixed Solutions",
+      "url": "https://eg.linkedin.com/jobs/view/sr-react-native-developer-hybrid-at-fixed-solutions-4494869393",
+      "source": "LinkedIn",
+      "location": "Heliopolis, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-01",
+      "age_days": 0,
+      "date_found": "2026-12-01",
+      "score": 90,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-165217",
+      "name": "Full Stack Product Software Engineer",
+      "company": "Dropbox",
+      "url": "https://jobicy.com/jobs/165217-full-stack-product-software-engineer-2",
+      "source": "Jobicy",
+      "location": "Poland",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Director",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Role Description As a Full Stack Engineer at Dropbox, you will help design and develop the seamless, scalable, and user-friendly experiences Dropbox users depend on. Your work will encompass both front-end and back-end development, supporting products that empower millions worldwide. You will work closely with cross-functional teams to transform ideas into reliable, scalable features that&hellip;",
+      "date_posted": "2026-12-01",
+      "age_days": 0,
+      "date_found": "2026-12-01",
+      "score": 75,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
     },
     {
       "id": "remotive-2091212",
@@ -78,8 +155,8 @@
       "salary": "",
       "description_excerpt": "<p style=\"padding: 0px; font-style: normal; font-variant: normal; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; line-height: 1.714; color: #292a2e; white-space: pre-wrap;\"><strong>You know SaaS. You like helping people get it right. And you'd rather have a real conversation than a hard sell.</strong></p>\n<p style=\"margin: 0.75rem 0px 0px; padding: 0px; font-style: normal; font-v",
       "date_posted": "2026-11-25",
-      "age_days": 5,
-      "date_found": "2026-11-30",
+      "age_days": 6,
+      "date_found": "2026-12-01",
       "score": 70,
       "score_breakdown": {
         "location": 20,
@@ -87,6 +164,52 @@
         "ai": 10
       },
       "is_new": false
+    },
+    {
+      "id": "linkedin-4489172349",
+      "name": "Staff Software Engineer - Frontend",
+      "company": "Procore Technologies",
+      "url": "https://eg.linkedin.com/jobs/view/staff-software-engineer-frontend-at-procore-technologies-4489172349",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-01",
+      "age_days": 0,
+      "date_found": "2026-12-01",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": false
+    },
+    {
+      "id": "linkedin-4496731068",
+      "name": "Deloitte Innovation Hub I Frontend Developer Senior Technical lead, Cairo, Egypt",
+      "company": "Deloitte",
+      "url": "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-frontend-developer-senior-technical-lead-cairo-egypt-at-deloitte-4496731068",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-01",
+      "age_days": 0,
+      "date_found": "2026-12-01",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
     },
     {
       "id": "linkedin-4491806194",
@@ -102,8 +225,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-11-18",
-      "age_days": 12,
-      "date_found": "2026-11-30",
+      "age_days": 13,
+      "date_found": "2026-12-01",
       "score": 60,
       "score_breakdown": {
         "location_mena": 20,
@@ -126,36 +249,14 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-11-21",
-      "age_days": 9,
-      "date_found": "2026-11-30",
+      "age_days": 10,
+      "date_found": "2026-12-01",
       "score": 55,
       "score_breakdown": {
         "location": 20,
         "fresh": 5
       },
       "is_new": false
-    },
-    {
-      "id": "vuejobs-2166171072",
-      "name": "【Engineer】フロントエンドエンジニア テックリード株式会社LITALICOTokyo, JapanVue-firstNuxt.jsFrontendremoteon-sitefull-time¥6-8M/yr12 days ago",
-      "company": "Logo of 株式会社LITALICO",
-      "url": "https://vuejobs.com/jobs/litalico-engineer",
-      "source": "VueJobs",
-      "location": "remote",
-      "workplace": "Remote",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "",
-      "age_days": null,
-      "date_found": "2026-11-30",
-      "score": 30,
-      "score_breakdown": {
-        "location": 20,
-        "vue_only": -20
-      },
-      "is_new": true
     }
   ]
 }
