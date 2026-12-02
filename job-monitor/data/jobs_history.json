@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01T17:11:23.810810+00:00",
-  "total_unique": 643,
+  "last_updated": "2026-12-02T22:33:57.918176+00:00",
+  "total_unique": 645,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -17853,6 +17853,58 @@
       "score_breakdown": {
         "location": 20,
         "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4497636007",
+      "name": "Senior Frontend Engineer - React , Typescript and data visualization",
+      "company": "SSC HR Solutions",
+      "url": "https://eg.linkedin.com/jobs/view/senior-frontend-engineer-react-typescript-and-data-visualization-at-ssc-hr-solutions-4497636007",
+      "source": "LinkedIn",
+      "location": "Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-02",
+      "age_days": 0,
+      "date_found": "2026-12-02",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4496724391",
+      "name": "Deloitte Innovation Hub I Senior Full Stack Engineer (Node.js, ReactJS, NextJS, AWS) – Cairo, Egypt",
+      "company": "Deloitte",
+      "url": "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-senior-full-stack-engineer-node-js-reactjs-nextjs-aws-–-cairo-egypt-at-deloitte-4496724391",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-01",
+      "age_days": 1,
+      "date_found": "2026-12-02",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "nextjs": 15,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
       },
       "is_new": true
     }
