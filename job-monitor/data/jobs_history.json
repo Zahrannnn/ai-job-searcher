@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-02T22:33:57.918176+00:00",
-  "total_unique": 645,
+  "last_updated": "2026-12-04T01:53:19.419640+00:00",
+  "total_unique": 648,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -17905,6 +17905,79 @@
         "location": 20,
         "fresh": 15,
         "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-166705",
+      "name": "Frontend Software Engineer",
+      "company": "Amplemarket",
+      "url": "https://jobicy.com/jobs/166705-frontend-software-engineer-2",
+      "source": "Jobicy",
+      "location": "EMEA,  LATAM",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and channel to reach&hellip;",
+      "date_posted": "2026-12-03",
+      "age_days": 1,
+      "date_found": "2026-12-04",
+      "score": 75,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-678439915",
+      "name": "Frontend Engineering SupervisorCompany hiddenKyiv, UkraineVue-firstNuxt.jsFrontendremotefull-timelead3 days agoPRO only",
+      "company": "Flag of Ukraine",
+      "url": "https://vuejobs.com/jobs/upstars-frontend-engineering-supervisor",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-04",
+      "score": 30,
+      "score_breakdown": {
+        "location": 20,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4495483824",
+      "name": "Frontend Lead – React Native",
+      "company": "QNBeyond Plus",
+      "url": "https://eg.linkedin.com/jobs/view/frontend-lead-–-react-native-at-qnbeyond-plus-4495483824",
+      "source": "LinkedIn",
+      "location": "Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-03",
+      "age_days": 1,
+      "date_found": "2026-12-04",
+      "score": 90,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15
       },
       "is_new": true
     }
