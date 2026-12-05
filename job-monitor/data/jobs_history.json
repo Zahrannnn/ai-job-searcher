@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04T01:53:19.419640+00:00",
-  "total_unique": 648,
+  "last_updated": "2026-12-05T08:53:54.502196+00:00",
+  "total_unique": 652,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -17978,6 +17978,113 @@
         "react": 25,
         "location": 20,
         "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-167457",
+      "name": "Senior Front End Engineer",
+      "company": "Thrill Labs",
+      "url": "https://jobicy.com/jobs/167457-senior-front-end-engineer",
+      "source": "Jobicy",
+      "location": "Europe",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "About the company At Thrill Labs, we're not just building a gaming company; we're creating a global sensation. We are the innovative force behind Thrill.com, a groundbreaking crypto gaming venture set to launch soon! Our mission? To build the world’s most epic gaming brand and craft magical experiences for millions of users. Backed by a&hellip;",
+      "date_posted": "2026-12-04",
+      "age_days": 1,
+      "date_found": "2026-12-05",
+      "score": 70,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-166909",
+      "name": "Senior Frontend Engineer",
+      "company": "Venn",
+      "url": "https://jobicy.com/jobs/166909-senior-frontend-engineer-4",
+      "source": "Jobicy",
+      "location": "Poland",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "About Venn Venn is building the business banking Canadian companies should already have. For decades, business owners here have banked with institutions that were slow, expensive and not built for them. Venn gives them multi-currency accounts, global transfers, corporate cards and AI finance tools in one place, so they spend less time on their finances&hellip;",
+      "date_posted": "2026-12-04",
+      "age_days": 1,
+      "date_found": "2026-12-05",
+      "score": 80,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "ai": 10,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-2044205829",
+      "name": "Senior JavaScript Developer-Vue | NodeSharesource Australia BPODavao City, PhilippinesVue-firstFull-stackremotefull-timesenior18 days ago",
+      "company": "Logo of Sharesource Australia BPO",
+      "url": "https://vuejobs.com/jobs/sharesource-australia-bpo-senior-javascript-developer-vue-node-2",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-05",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-xperteez-technology-4845360",
+      "name": "Software Engineer - Backend, Remote- Contract",
+      "company": "Xperteez Technology",
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-backend-remote-contract-1712207078?utm_source=api",
+      "source": "Himalayas",
+      "location": "United States",
+      "workplace": "Remote",
+      "job_type": "Contractor",
+      "experience_years": "Mid-level",
+      "skills": [
+        "Backend-Engineer",
+        "Software-Engineer",
+        "Contract-Software-Engineer"
+      ],
+      "salary": "50-100 USD",
+      "description_excerpt": "Role Title: Software Engineer - Backend Role Type: Contract (~15 hrs a week) Location: Remote Required Skills: • Python3 • JAVA • Rust • Algorithms • Basics C++ • Typescript • Bug fixing • Feature implementation • Codebase refactoring • Performance optimization Opportunity Snapshot: • Time per task: 5 hours for trainers and 1.",
+      "date_posted": "2026-12-05",
+      "age_days": 0,
+      "date_found": "2026-12-05",
+      "score": 80,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "salary": 5
       },
       "is_new": true
     }
