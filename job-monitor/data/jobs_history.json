@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T08:53:54.502196+00:00",
-  "total_unique": 652,
+  "last_updated": "2026-12-06T08:40:08.842289+00:00",
+  "total_unique": 659,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -18085,6 +18085,185 @@
         "location": 20,
         "fresh": 15,
         "salary": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-167647",
+      "name": "Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)",
+      "company": "Freestar",
+      "url": "https://jobicy.com/jobs/167647-senior-software-engineer-javascript-ad-tech-experience-required-remote-us-only",
+      "source": "Jobicy",
+      "location": "USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "About Freestar Freestar is a pioneering company that engineers best-in-class, cutting-edge solutions for website monetization. We achieve this by leveraging our industry-leading technology, vast data resources, and remarkable scale. Our mission is to empower Publishers to maximize their revenue potential seamlessly while freeing themselves from the burden of ad operations. This allows publishers to focus&hellip;",
+      "date_posted": "2026-12-06",
+      "age_days": 0,
+      "date_found": "2026-12-06",
+      "score": 70,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-167619",
+      "name": "Senior Frontend Engineer",
+      "company": "Trading 212",
+      "url": "https://jobicy.com/jobs/167619-senior-frontend-engineer-5",
+      "source": "Jobicy",
+      "location": "Bulgaria,  Germany,  Poland,  Romania,  Spain,  UK",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Our mission is to enable everyone to build wealth We reinvent how trading and investing work by creating exceptional products people love. That takes high standards, high velocity and engineers who own what they ship. Today, we serve over 6 million clients, with more than €38 billion in assets under management. At that scale, frontend&hellip;",
+      "date_posted": "2026-12-06",
+      "age_days": 0,
+      "date_found": "2026-12-06",
+      "score": 80,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-3623544298",
+      "name": "Senior Frontend EngineerOnBoardVue-firstFrontendremotefull-timesenior11 days ago",
+      "company": "Logo of OnBoard",
+      "url": "https://vuejobs.com/jobs/onboard-senior-frontend-engineer",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-06",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-1751836142",
+      "name": "Senior/Mid-Level Frontend Developer (TypeScript & Vue.js)Company hiddenRadinovo, BulgariaVue-firstFrontendremoteon-sitefull-time4 days agoPRO only",
+      "company": "Flag of Bulgaria",
+      "url": "https://vuejobs.com/jobs/liebherr-aerospace-lindenberg-gmbh-senior-mid-level-frontend-developer-typescript-vue-js",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-06",
+      "score": 45,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-nava-com-16278569",
+      "name": "Desenvolvedor Fullstack Sênior (Java/Angular)",
+      "company": "NAVA",
+      "url": "https://himalayas.app/companies/nava-com/jobs/desenvolvedor-fullstack-senior-java-angular?utm_source=api",
+      "source": "Himalayas",
+      "location": "Brazil",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Senior",
+      "skills": [
+        "Full-Stack-Developer",
+        "Backend-Engineer",
+        "Front-End-Developer",
+        "Software-Engineer"
+      ],
+      "salary": "",
+      "description_excerpt": "A Nava está buscando Desenvolvedor Fullstack para atuar em um dos maiores clientes financeiros.",
+      "date_posted": "2026-12-06",
+      "age_days": 0,
+      "date_found": "2026-12-06",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "angular_only": -30
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4498961481",
+      "name": "Software Engineer II ( Frontend )",
+      "company": "EVA pharma",
+      "url": "https://eg.linkedin.com/jobs/view/software-engineer-ii-frontend-at-eva-pharma-4498961481",
+      "source": "LinkedIn",
+      "location": "Giza, Al Jizah, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-06",
+      "age_days": 0,
+      "date_found": "2026-12-06",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4494925483",
+      "name": "Senior Frontend Developer (React)",
+      "company": "Qureos",
+      "url": "https://eg.linkedin.com/jobs/view/senior-frontend-developer-react-at-qureos-4494925483",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-11-25",
+      "age_days": 11,
+      "date_found": "2026-12-06",
+      "score": 85,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 5,
+        "senior_ic": 5
       },
       "is_new": true
     }
