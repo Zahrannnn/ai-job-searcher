@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T09:38:29.517957+00:00",
-  "total_unique": 662,
+  "last_updated": "2026-12-08T11:45:21.522112+00:00",
+  "total_unique": 665,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -18349,6 +18349,92 @@
         "location": 20,
         "fresh": 15,
         "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-167942",
+      "name": "Engineering Manager - Frontend (UK)",
+      "company": "Pigment",
+      "url": "https://jobicy.com/jobs/167942-engineering-manager-frontend-uk",
+      "source": "Jobicy",
+      "location": "UK",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.&hellip;",
+      "date_posted": "2026-12-07",
+      "age_days": 1,
+      "date_found": "2026-12-08",
+      "score": 85,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "ai": 10
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-proshop-erp-2293558",
+      "name": "Senior Software Engineer",
+      "company": "ProShop ERP",
+      "url": "https://himalayas.app/companies/proshop-erp/jobs/senior-software-engineer?utm_source=api",
+      "source": "Himalayas",
+      "location": "United States",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Senior",
+      "skills": [
+        "Software-Engineer",
+        "Full-Stack-Developer",
+        "Full-Stack-Engineer",
+        "Frontend-Engineer"
+      ],
+      "salary": "",
+      "description_excerpt": "The ProShop Mission Statement:We empower manufacturers with software grounded in deep industry insight to unlock the full potential of their business and strengthen the communities they serve.",
+      "date_posted": "2026-12-08",
+      "age_days": 0,
+      "date_found": "2026-12-08",
+      "score": 70,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-gi-group-holding-12762609",
+      "name": "Desarrollador Fullstack",
+      "company": "Gi Group Holding",
+      "url": "https://himalayas.app/companies/gi-group-holding/jobs/desarrollador-fullstack?utm_source=api",
+      "source": "Himalayas",
+      "location": "Mexico",
+      "workplace": "Remote",
+      "job_type": "Temporary",
+      "experience_years": "Mid-level",
+      "skills": [
+        "Full-Stack-Developer",
+        "Full-Stack-Engineer",
+        "Backend-Engineer",
+        "Front-End-Developer",
+        "Web-Developer"
+      ],
+      "salary": "",
+      "description_excerpt": "Hard Skills: • Licenciatura en Ciencias en Ingeniería Eléctrica o Ciencias de la Computación.",
+      "date_posted": "2026-12-08",
+      "age_days": 0,
+      "date_found": "2026-12-08",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
       },
       "is_new": true
     }
