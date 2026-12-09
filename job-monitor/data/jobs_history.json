@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T11:45:21.522112+00:00",
-  "total_unique": 665,
+  "last_updated": "2026-12-09T12:30:27.439409+00:00",
+  "total_unique": 668,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -18435,6 +18435,79 @@
       "score_breakdown": {
         "location": 20,
         "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "arbeitnow-remote-software-engineer-front-end-design-153695",
+      "name": "Software Engineer, Front End & Design",
+      "company": "Circuithub",
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-front-end-design-153695",
+      "source": "Arbeitnow",
+      "location": "Remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [
+        "Software Engineering"
+      ],
+      "salary": "",
+      "description_excerpt": "<h2>About CircuitHub</h2><p style=\"min-height:1.5em\">CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world of prototyping and low-volume production: a 10x throughput improvement in one of the world's most foundational industries.</p><p style=\"min-height:1.5em\">We've raised $45M from top-tier investors including",
+      "date_posted": "2026-12-09",
+      "age_days": 0,
+      "date_found": "2026-12-09",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4497961543",
+      "name": "Senior React Native Developer: [Hybrid]",
+      "company": "Fixed Solutions",
+      "url": "https://eg.linkedin.com/jobs/view/senior-react-native-developer-hybrid-at-fixed-solutions-4497961543",
+      "source": "LinkedIn",
+      "location": "Heliopolis, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-09",
+      "age_days": 0,
+      "date_found": "2026-12-09",
+      "score": 95,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4495703035",
+      "name": "React Native Developer",
+      "company": "QNBeyond Plus",
+      "url": "https://eg.linkedin.com/jobs/view/react-native-developer-at-qnbeyond-plus-4495703035",
+      "source": "LinkedIn",
+      "location": "Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-03",
+      "age_days": 6,
+      "date_found": "2026-12-09",
+      "score": 85,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 10
       },
       "is_new": true
     }
