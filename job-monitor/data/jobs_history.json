@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T12:30:27.439409+00:00",
-  "total_unique": 668,
+  "last_updated": "2026-12-10T15:11:31.546381+00:00",
+  "total_unique": 670,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -18508,6 +18508,56 @@
         "react": 25,
         "location": 20,
         "fresh": 10
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-168268",
+      "name": "Software Engineering Manager (Hands-On, Frontend)",
+      "company": "Pigment",
+      "url": "https://jobicy.com/jobs/168268-software-engineering-manager-hands-on-frontend",
+      "source": "Jobicy",
+      "location": "UK",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.&hellip;",
+      "date_posted": "2026-12-10",
+      "age_days": 0,
+      "date_found": "2026-12-10",
+      "score": 85,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "ai": 10
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-3101285576",
+      "name": "游戏开发工程师2UP.ioTaipei, TaiwanVue-plusFrontendremotefull-timemid-level14 days ago",
+      "company": "Logo of 2UP.io",
+      "url": "https://vuejobs.com/jobs/2up-io",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-10",
+      "score": 30,
+      "score_breakdown": {
+        "location": 20,
+        "vue_only": -20
       },
       "is_new": true
     }
