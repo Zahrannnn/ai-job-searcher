@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-10T15:11:31.543122+00:00",
-  "total_items": 4,
-  "new_count": 2,
+  "last_run": "2026-12-11T16:13:25.906011+00:00",
+  "total_items": 10,
+  "new_count": 3,
   "items": [
     {
       "id": "remotive-2091165",
@@ -44,8 +44,8 @@
       "salary": "$3.5k–$5k/month",
       "description_excerpt": "<p dir=\"ltr\" style=\"line-height: 1.3800000000000001; margin-top: 12pt; margin-bottom: 12pt;\"><span style=\"color: #000000; background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;\">We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental healt",
       "date_posted": "2026-11-29",
-      "age_days": 11,
-      "date_found": "2026-12-10",
+      "age_days": 12,
+      "date_found": "2026-12-11",
       "score": 100,
       "score_breakdown": {
         "react": 25,
@@ -57,6 +57,88 @@
         "salary": 5
       },
       "is_new": false
+    },
+    {
+      "id": "jobicy-160794",
+      "name": "Software Engineer - Console",
+      "company": "XBOW",
+      "url": "https://jobicy.com/jobs/160794-software-engineer-console",
+      "source": "Jobicy",
+      "location": "Argentina,  Europe,  USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "About XBOW Build the future of offensive security with XBOW. Attackers are already using AI to move faster than defenders can react—we’re creating the platform that puts security ahead in the arms race. Our AI-powered system autonomously discovers, validates, and even exploits vulnerabilities, giving organizations proof-backed results in hours instead of weeks. Founded by Oege&hellip;",
+      "date_posted": "2026-12-11",
+      "age_days": 0,
+      "date_found": "2026-12-11",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "ai": 10
+      },
+      "is_new": false
+    },
+    {
+      "id": "linkedin-4496724391",
+      "name": "Deloitte Innovation Hub I Senior Full Stack Engineer (Node.js, ReactJS, NextJS, AWS) – Cairo, Egypt",
+      "company": "Deloitte",
+      "url": "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-senior-full-stack-engineer-node-js-reactjs-nextjs-aws-–-cairo-egypt-at-deloitte-4496724391",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-01",
+      "age_days": 10,
+      "date_found": "2026-12-11",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "nextjs": 15,
+        "location": 20,
+        "fresh": 5,
+        "senior_ic": 5
+      },
+      "is_new": false
+    },
+    {
+      "id": "linkedin-4500679661",
+      "name": "Senior React Engineer (TypeScript / Next.js) - Fintech",
+      "company": "First.tech Group",
+      "url": "https://eg.linkedin.com/jobs/view/senior-react-engineer-typescript-next-js-fintech-at-first-tech-group-4500679661",
+      "source": "LinkedIn",
+      "location": "Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-10",
+      "age_days": 1,
+      "date_found": "2026-12-11",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "nextjs": 15,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
     },
     {
       "id": "jobicy-168268",
@@ -75,8 +157,8 @@
       "salary": "",
       "description_excerpt": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.&hellip;",
       "date_posted": "2026-12-10",
-      "age_days": 0,
-      "date_found": "2026-12-10",
+      "age_days": 1,
+      "date_found": "2026-12-11",
       "score": 85,
       "score_breakdown": {
         "typescript": 10,
@@ -84,41 +166,86 @@
         "fresh": 15,
         "ai": 10
       },
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "jobicy-159706",
-      "name": "Staff Software Engineer, Product/AI",
-      "company": "Customer.io",
-      "url": "https://jobicy.com/jobs/159706-staff-software-engineer-product-ai",
-      "source": "Jobicy",
-      "location": "LATAM,  Canada,  USA",
-      "workplace": "Remote",
+      "id": "linkedin-4484693142",
+      "name": "Senior Full Stack Engineer (Node/React) - Remote",
+      "company": "Kake",
+      "url": "https://eg.linkedin.com/jobs/view/senior-full-stack-engineer-node-react-remote-at-kake-4484693142",
+      "source": "LinkedIn",
+      "location": "Cairo, Egypt",
+      "workplace": "On-site",
       "job_type": "",
-      "experience_years": "Director",
-      "skills": [
-        "Software Engineering",
-        "Full-Time"
-      ],
+      "experience_years": "",
+      "skills": [],
       "salary": "",
-      "description_excerpt": "Hi, I'm Paul, VP of Engineering at Customer.io. We're looking for a staff product engineer — not a generalist who happens to touch frontend and backend, but someone who thinks like a product owner and ships like an engineer. About Customer.io Over 9,000 companies — from scrappy startups to global brands — use our platform&hellip;",
-      "date_posted": "2026-12-09",
-      "age_days": 1,
-      "date_found": "2026-12-10",
+      "description_excerpt": "",
+      "date_posted": "2026-11-30",
+      "age_days": 11,
+      "date_found": "2026-12-11",
       "score": 85,
       "score_breakdown": {
+        "react": 25,
         "location": 20,
-        "fresh": 15,
-        "ai": 10,
-        "founding": 10
+        "fresh": 5,
+        "senior_ic": 5
       },
       "is_new": false
     },
     {
-      "id": "vuejobs-3101285576",
-      "name": "游戏开发工程师2UP.ioTaipei, TaiwanVue-plusFrontendremotefull-timemid-level14 days ago",
-      "company": "Logo of 2UP.io",
-      "url": "https://vuejobs.com/jobs/2up-io",
+      "id": "linkedin-4495483824",
+      "name": "Frontend Lead – React Native",
+      "company": "QNBeyond Plus",
+      "url": "https://eg.linkedin.com/jobs/view/frontend-lead-–-react-native-at-qnbeyond-plus-4495483824",
+      "source": "LinkedIn",
+      "location": "Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-03",
+      "age_days": 8,
+      "date_found": "2026-12-11",
+      "score": 80,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 5
+      },
+      "is_new": false
+    },
+    {
+      "id": "linkedin-4498963503",
+      "name": "Senior Frontend Engineer (UI/UX)",
+      "company": "SSC HR Solutions",
+      "url": "https://eg.linkedin.com/jobs/view/senior-frontend-engineer-ui-ux-at-ssc-hr-solutions-4498963503",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-06",
+      "age_days": 5,
+      "date_found": "2026-12-11",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 10,
+        "senior_ic": 5
+      },
+      "is_new": false
+    },
+    {
+      "id": "vuejobs-3348830230",
+      "name": "Frontend Developer (Vue 3 + Vuetify 3)Company hiddenNoida, IndiaVue-firstFrontendremotefull-timesenior2 days agoPRO only",
+      "company": "Flag of India",
+      "url": "https://vuejobs.com/jobs/algoworks-technologies-private-limited-frontend-developer-vue-3-vuetify-3",
       "source": "VueJobs",
       "location": "remote",
       "workplace": "Remote",
@@ -128,10 +255,34 @@
       "description_excerpt": "",
       "date_posted": "",
       "age_days": null,
-      "date_found": "2026-12-10",
-      "score": 30,
+      "date_found": "2026-12-11",
+      "score": 35,
       "score_breakdown": {
         "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-928616199",
+      "name": "Senior Full Stack Engineer (Front-end focus)fabriqParis, FranceVue-firstFull-stackremotefull-timesenior€70-90K/yr24 days ago",
+      "company": "Logo of fabriq",
+      "url": "https://vuejobs.com/jobs/fabriq-senior-full-stack-engineer-front-end-focus",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-11",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
         "vue_only": -20
       },
       "is_new": true

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10T15:11:31.546381+00:00",
-  "total_unique": 670,
+  "last_updated": "2026-12-11T16:13:25.910269+00:00",
+  "total_unique": 673,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -18558,6 +18558,79 @@
       "score_breakdown": {
         "location": 20,
         "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-3348830230",
+      "name": "Frontend Developer (Vue 3 + Vuetify 3)Company hiddenNoida, IndiaVue-firstFrontendremotefull-timesenior2 days agoPRO only",
+      "company": "Flag of India",
+      "url": "https://vuejobs.com/jobs/algoworks-technologies-private-limited-frontend-developer-vue-3-vuetify-3",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-11",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-928616199",
+      "name": "Senior Full Stack Engineer (Front-end focus)fabriqParis, FranceVue-firstFull-stackremotefull-timesenior€70-90K/yr24 days ago",
+      "company": "Logo of fabriq",
+      "url": "https://vuejobs.com/jobs/fabriq-senior-full-stack-engineer-front-end-focus",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-11",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4500679661",
+      "name": "Senior React Engineer (TypeScript / Next.js) - Fintech",
+      "company": "First.tech Group",
+      "url": "https://eg.linkedin.com/jobs/view/senior-react-engineer-typescript-next-js-fintech-at-first-tech-group-4500679661",
+      "source": "LinkedIn",
+      "location": "Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-10",
+      "age_days": 1,
+      "date_found": "2026-12-11",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "nextjs": 15,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
       },
       "is_new": true
     }
