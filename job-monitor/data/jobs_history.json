@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T16:13:25.910269+00:00",
-  "total_unique": 673,
+  "last_updated": "2026-12-12T15:29:00.921229+00:00",
+  "total_unique": 675,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -18631,6 +18631,56 @@
         "location": 20,
         "fresh": 15,
         "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-168632",
+      "name": "Full Stack Developer - Java & React (f/m/d)",
+      "company": "ecosio",
+      "url": "https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4",
+      "source": "Jobicy",
+      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Any",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). Our brand slogan is Connections That Work as we believe strong&hellip;",
+      "date_posted": "2026-12-12",
+      "age_days": 0,
+      "date_found": "2026-12-12",
+      "score": 90,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-335176443",
+      "name": "Vue.js Front-End EngineerBright Vision TechnologiesJacksonville, United StatesVue-firstFrontendremotefull-timesenior$115-165K/yr9 days ago",
+      "company": "Logo of Bright Vision Technologies",
+      "url": "https://vuejobs.com/jobs/bright-vision-technologies-vue-js-front-end-engineer",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-12",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
       },
       "is_new": true
     }
