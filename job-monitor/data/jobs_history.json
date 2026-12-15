@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T15:26:36.991339+00:00",
-  "total_unique": 680,
+  "last_updated": "2026-12-15T20:07:24.917690+00:00",
+  "total_unique": 681,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -18814,6 +18814,35 @@
         "react": 25,
         "typescript": 10,
         "location": 20,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-169164",
+      "name": "Senior Frontend Developer (React) - ShareGate",
+      "company": "Workleap",
+      "url": "https://jobicy.com/jobs/169164-senior-frontend-developer-react-sharegate",
+      "source": "Jobicy",
+      "location": "Canada",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Company Description Workleap is a Montreal-based tech company, founded in 2006. We're builders at heart, we make simple products that actually matter to the people who use them. We have two product lines: Workleap, built to make every manager more effective, and ShareGate, the world's leading solution for Microsoft 365 migration and governance. More than&hellip;",
+      "date_posted": "2026-12-15",
+      "age_days": 0,
+      "date_found": "2026-12-15",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
         "senior_ic": 5
       },
       "is_new": true

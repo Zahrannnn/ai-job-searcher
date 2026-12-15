@@ -1,32 +1,33 @@
 # Job Monitor Report
 
-- **Last run:** 2026-12-14T15:26:36.986688+00:00
+- **Last run:** 2026-12-15T20:07:24.914178+00:00
 - **Total items found:** 5
-- **New since last run:** 2
+- **New since last run:** 1
 - **Alert threshold (score ≥ 70):** 3 items
 
 ## Top 3 matches (score ≥ 70)
 
-### Senior Software Engineer (Full Stack | Node.js & React | AI Focus) @ Oowlish Technology
-- **Score:** 100/100 — **Brazil** (0d ago) — Remote
+### Senior Frontend Developer (React) - ShareGate @ Workleap
+- **Score:** 100/100 — **Canada** (0d ago) — Remote
 - **Source:** Jobicy
 - **Skills:** Software Engineering, Full-Time
-- **Apply:** https://jobicy.com/jobs/155233-senior-software-engineer-full-stack-node-js-react-ai-focus
-- **Score breakdown:** react=+25, typescript=+10, location=+20, fresh=+15, ai=+10, senior_ic=+5
+- **Apply:** https://jobicy.com/jobs/169164-senior-frontend-developer-react-sharegate
+- **Score breakdown:** react=+25, typescript=+10, location=+20, fresh=+15, senior_ic=+5
 
-### Senior Frontend Engineer (React / TypeScript)Company hiddenVue-plusFrontendremoteon-sitefull-time5 days agoPRO only @ 
-- **Score:** 90/100 — **remote** (?) — Remote
-- **Source:** VueJobs
-- **Apply:** https://vuejobs.com/jobs/n-ix-senior-frontend-engineer-react-typescript
-- **Score breakdown:** react=+25, typescript=+10, location=+20, senior_ic=+5
-
-### Frontend Lead – React Native @ QNBeyond Plus
-- **Score:** 80/100 — **Cairo, Egypt** (11d ago) — On-site
+### Deloitte Innovation Hub I Senior Full Stack Engineer (Node.js, ReactJS, NextJS, AWS) – Cairo, Egypt @ Deloitte
+- **Score:** 100/100 — **Cairo, Cairo, Egypt** (14d ago) — On-site
 - **Source:** LinkedIn
-- **Apply:** https://eg.linkedin.com/jobs/view/frontend-lead-–-react-native-at-qnbeyond-plus-4495483824
-- **Score breakdown:** react=+25, location=+20, fresh=+5
+- **Apply:** https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-senior-full-stack-engineer-node-js-reactjs-nextjs-aws-–-cairo-egypt-at-deloitte-4496724391
+- **Score breakdown:** react=+25, nextjs=+15, location=+20, fresh=+5, senior_ic=+5
+
+### Senior Software Engineer, Frontend | Product Engineering @ TRM Labs
+- **Score:** 80/100 — **USA** (0d ago) — Remote
+- **Source:** Jobicy
+- **Skills:** Software Engineering, Full-Time
+- **Apply:** https://jobicy.com/jobs/162134-senior-software-engineer-frontend-product-engineering
+- **Score breakdown:** location=+20, fresh=+15, ai=+10, senior_ic=+5
 
 ## Below threshold (next 2)
 
 - **65/100** — Frontend Software Engineer @ Newsweek (Argentina) — https://jobicy.com/jobs/169047-frontend-software-engineer-3
-- **65/100** — Frontend Software Engineer @ Wayflyer (Europe) — https://jobicy.com/jobs/161933-frontend-software-engineer
+- **65/100** — Senior Front-End Engineer @ Wiley (Amman, Amman, Jordan) — https://jo.linkedin.com/jobs/view/senior-front-end-engineer-at-wiley-4491806194
