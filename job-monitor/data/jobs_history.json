@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15T20:07:24.917690+00:00",
-  "total_unique": 681,
+  "last_updated": "2026-12-16T12:10:41.496256+00:00",
+  "total_unique": 687,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -18843,6 +18843,161 @@
         "typescript": 10,
         "location": 20,
         "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-169281",
+      "name": "Senior Engineer, Scientific Software and Developer Platform, Modeling and Simulation",
+      "company": "Kairos Power",
+      "url": "https://jobicy.com/jobs/169281-senior-engineer-scientific-software-and-developer-platform-modeling-and-simulation",
+      "source": "Jobicy",
+      "location": "USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through the commercialization of the fluoride-salt-cooled, high-temperature reactor (FHR) that can&hellip;",
+      "date_posted": "2026-12-16",
+      "age_days": 0,
+      "date_found": "2026-12-16",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15,
+        "founding": 10,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "arbeitnow-freelance-senior-drupal-front-end-developer-remote-berlin-110898",
+      "name": "Freelance Senior Drupal Front-end Developer (m/f/d), remote",
+      "company": "B-works",
+      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-front-end-developer-remote-berlin-110898",
+      "source": "Arbeitnow",
+      "location": "Berlin",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [
+        "Remote",
+        "Web Development"
+      ],
+      "salary": "",
+      "description_excerpt": "<h2>The project</h2><p>B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. We build, migrate and operate websites for organisations in the public and private sector, among them Kantonsspital Baden.</p><p>We are bidding for a multi-year contract with a public-sector client in the EU: the one-to-one rebuild of a large website in Drupal, the full content migration from the existing CMS, and support for up to four years. For this project we are putting together a ",
+      "date_posted": "2026-12-16",
+      "age_days": 0,
+      "date_found": "2026-12-16",
+      "score": 70,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "arbeitnow-freelance-senior-typescript-nextjs-engineers-german-c1-front-end-back-end-ops-ux-ui-london-398635",
+      "name": "Freelance Senior TypeScript / Next.js Engineers (m/f/d), German C1: front end, back end, ops, UX/UI",
+      "company": "B-works",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/b-works/freelance-senior-typescript-nextjs-engineers-german-c1-front-end-back-end-ops-ux-ui-london-398635",
+      "source": "Arbeitnow",
+      "location": "London",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [
+        "Remote",
+        "Software Development"
+      ],
+      "salary": "",
+      "description_excerpt": "<h2>The project</h2><p>B-works is a Swiss digital agency founded in 2016 and based in Cham. We build, migrate and operate Drupal websites for organisations in the public and private sector, among them Kantonsspital Baden, and we build and maintain web applications, for example an environmental calculator, a survey platform and a social media management app.</p><p>We are bidding for a multi-year contract with a Swiss cantonal administration: the takeover, maintenance, support, operation and furth",
+      "date_posted": "2026-12-16",
+      "age_days": 0,
+      "date_found": "2026-12-16",
+      "score": 95,
+      "score_breakdown": {
+        "nextjs": 15,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4502111060",
+      "name": "Lead Frontend Engineer",
+      "company": "First.tech Group",
+      "url": "https://eg.linkedin.com/jobs/view/lead-frontend-engineer-at-first-tech-group-4502111060",
+      "source": "LinkedIn",
+      "location": "Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-16",
+      "age_days": 0,
+      "date_found": "2026-12-16",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4503060818",
+      "name": "Sr .React Native Developer.",
+      "company": "Fixed Solutions",
+      "url": "https://eg.linkedin.com/jobs/view/sr-react-native-developer-at-fixed-solutions-4503060818",
+      "source": "LinkedIn",
+      "location": "Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-16",
+      "age_days": 0,
+      "date_found": "2026-12-16",
+      "score": 90,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4503070413",
+      "name": "Senior Frontend Developer",
+      "company": "Synmatch AI",
+      "url": "https://eg.linkedin.com/jobs/view/senior-frontend-developer-at-synmatch-ai-4503070413",
+      "source": "LinkedIn",
+      "location": "Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-16",
+      "age_days": 0,
+      "date_found": "2026-12-16",
+      "score": 80,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "ai": 10,
         "senior_ic": 5
       },
       "is_new": true
