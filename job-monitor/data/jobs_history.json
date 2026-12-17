@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T12:10:41.496256+00:00",
-  "total_unique": 687,
+  "last_updated": "2026-12-17T06:59:44.905489+00:00",
+  "total_unique": 690,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -18999,6 +18999,84 @@
         "fresh": 15,
         "ai": 10,
         "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-169475",
+      "name": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "company": "Elevenlabs",
+      "url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
+      "source": "Jobicy",
+      "location": "Bulgaria,  Czechia,  Denmark,  Germany,  Hungary,  Ireland,  Sweden,  Switzerland,  UAE,  UK",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Any",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of&hellip;",
+      "date_posted": "2026-12-16",
+      "age_days": 1,
+      "date_found": "2026-12-17",
+      "score": 85,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "ai": 10,
+        "founding": 10
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-169473",
+      "name": "Full-Stack Engineer (Front-End Leaning) - Poland",
+      "company": "Elevenlabs",
+      "url": "https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland",
+      "source": "Jobicy",
+      "location": "Poland",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Any",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "ElevenLabs was founded by two Poles, and we're now building our strongest engineering teams in Poland. Teams here own products used by millions and some of the hardest problems in AI, with the autonomy to set direction and ship fast. We back our people in becoming recognised technical pioneers whose work is seen worldwide. If&hellip;",
+      "date_posted": "2026-12-16",
+      "age_days": 1,
+      "date_found": "2026-12-17",
+      "score": 85,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "founding": 10
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-1868420504",
+      "name": "Front End DeveloperClark OutsourcingAngeles City, PhilippinesVue-firstNuxt.jsFrontendremotefull-timemid-level22 days ago",
+      "company": "Logo of Clark Outsourcing",
+      "url": "https://vuejobs.com/jobs/clark-outsourcing-front-end-developer",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-17",
+      "score": 30,
+      "score_breakdown": {
+        "location": 20,
+        "vue_only": -20
       },
       "is_new": true
     }
