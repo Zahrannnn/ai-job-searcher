@@ -1,55 +1,33 @@
 # Job Monitor Report
 
-- **Last run:** 2026-12-17T06:59:44.901808+00:00
-- **Total items found:** 10
-- **New since last run:** 3
-- **Alert threshold (score ≥ 70):** 6 items
+- **Last run:** 2026-12-18T06:23:04.682092+00:00
+- **Total items found:** 5
+- **New since last run:** 2
+- **Alert threshold (score ≥ 70):** 3 items
 
-## Top 6 matches (score ≥ 70)
+## Top 3 matches (score ≥ 70)
 
 ### Tech Lead Full-Stack Rails Engineer @ Mitre Media
-- **Score:** 100/100 — **USA, Canada, USA timezones** (3d ago) — Remote
+- **Score:** 100/100 — **USA, Canada, USA timezones** (4d ago) — Remote
 - **Source:** Remotive
 - **Skills:** api, CSS, docker, elasticsearch, fullstack
 - **Apply:** https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746
-- **Score breakdown:** react=+25, location=+20, fresh=+15, ai=+10, salary=+5
+- **Score breakdown:** react=+25, location=+20, fresh=+10, ai=+10, salary=+5
 
-### Senior Engineer, Scientific Software and Developer Platform, Modeling and Simulation @ Kairos Power
-- **Score:** 100/100 — **USA** (1d ago) — Remote
-- **Source:** Jobicy
-- **Skills:** Software Engineering, Full-Time
-- **Apply:** https://jobicy.com/jobs/169281-senior-engineer-scientific-software-and-developer-platform-modeling-and-simulation
-- **Score breakdown:** react=+25, location=+20, fresh=+15, founding=+10, senior_ic=+5
+### Product Engineer (Web) @ Searoutes
+- **Score:** 100/100 — **Germany** (1d ago) — Remote
+- **Source:** Arbeitnow
+- **Skills:** Engineering, Logistics and Supply Chain, Tech, Remote
+- **Apply:** https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248
+- **Score breakdown:** react=+25, typescript=+10, location=+20, fresh=+15
 
 ### ETIC, Full Stack Developer (Python+React) - Senior Associate @ PwC Egypt Technology and Innovation Centre (ETIC)
-- **Score:** 95/100 — **Cairo, Cairo, Egypt** (2d ago) — On-site
+- **Score:** 95/100 — **Cairo, Cairo, Egypt** (3d ago) — On-site
 - **Source:** LinkedIn
 - **Apply:** https://eg.linkedin.com/jobs/view/etic-full-stack-developer-python+react-senior-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4492694644
 - **Score breakdown:** react=+25, location=+20, fresh=+15, senior_ic=+5
 
-### Full-Stack Engineer (Frontend Leaning) - ElevenAI @ Elevenlabs
-- **Score:** 85/100 — **Bulgaria,  Czechia,  Denmark,  Germany,  Hungary,  Ireland,  Sweden,  Switzerland,  UAE,  UK** (1d ago) — Remote
-- **Source:** Jobicy
-- **Skills:** Software Engineering, Full-Time
-- **Apply:** https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai
-- **Score breakdown:** location=+20, fresh=+15, ai=+10, founding=+10
+## Below threshold (next 2)
 
-### Full-Stack Engineer (Front-End Leaning) - Poland @ Elevenlabs
-- **Score:** 85/100 — **Poland** (1d ago) — Remote
-- **Source:** Jobicy
-- **Skills:** Software Engineering, Full-Time
-- **Apply:** https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland
-- **Score breakdown:** typescript=+10, location=+20, fresh=+15, founding=+10
-
-### Frontend Lead – React Native @ QNBeyond Plus
-- **Score:** 80/100 — **Cairo, Egypt** (14d ago) — On-site
-- **Source:** LinkedIn
-- **Apply:** https://eg.linkedin.com/jobs/view/frontend-lead-–-react-native-at-qnbeyond-plus-4495483824
-- **Score breakdown:** react=+25, location=+20, fresh=+5
-
-## Below threshold (next 4)
-
-- **65/100** — Lead Frontend Engineer @ First.tech Group (Cairo, Egypt) — https://eg.linkedin.com/jobs/view/lead-frontend-engineer-at-first-tech-group-4502111060
-- **60/100** — Senior Frontend Engineer (UI/UX) @ SSC HR Solutions (Cairo, Cairo, Egypt) — https://eg.linkedin.com/jobs/view/senior-frontend-engineer-ui-ux-at-ssc-hr-solutions-4498963503
-- **60/100** — Senior Front-End Engineer @ Wiley (Amman, Amman, Jordan) — https://jo.linkedin.com/jobs/view/senior-front-end-engineer-at-wiley-4491806194
-- **30/100** — Front End DeveloperClark OutsourcingAngeles City, PhilippinesVue-firstNuxt.jsFrontendremotefull-timemid-level22 days ago @ Logo of Clark Outsourcing (remote) — https://vuejobs.com/jobs/clark-outsourcing-front-end-developer
+- **35/100** — Vue.js Front-End EngineerCompany hiddenSan Marco, United StatesVue-firstFrontendremotefull-timesenior$115-165K/yr3 days agoPRO only @ Flag of United States (remote) — https://vuejobs.com/jobs/bright-vision-technologies-vue-js-front-end-engineer-2
+- **30/100** — 【Engineer】フロントエンドエンジニア（テックリード/EM）株式会社LITALICOTokyo, JapanVue-firstNuxt.jsFrontendremoteon-sitefull-time¥6-8M/yr30 days ago @ Logo of 株式会社LITALICO (remote) — https://vuejobs.com/jobs/litalico-engineer-em

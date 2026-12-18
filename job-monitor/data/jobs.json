@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-17T06:59:44.901808+00:00",
-  "total_items": 10,
-  "new_count": 3,
+  "last_run": "2026-12-18T06:23:04.682092+00:00",
+  "total_items": 5,
+  "new_count": 2,
   "items": [
     {
       "id": "remotive-2069746",
@@ -41,46 +41,46 @@
       "salary": "$170k - $200k",
       "description_excerpt": "<p class=\"h1\" dir=\"ltr\" style=\"line-height: 1.38; background-color: #ffffff; margin-top: 24pt; margin-bottom: 0pt; padding: 0pt 0pt 6pt 0pt;\"><span style=\"color: #000000; font-weight: bold; white-space-collapse: preserve;\">About Mitre Media</span></p>\n<p dir=\"ltr\" style=\"line-height: 1.38; background-color: #ffffff; margin-top: 0pt; margin-bottom: 0pt; padding: 0pt 0pt 18pt 0pt;\"><span style=\"color: #000000; background-color: transparent; font-weight: 400; font-style: normal; font-variant: norma",
       "date_posted": "2026-12-14",
-      "age_days": 3,
-      "date_found": "2026-12-17",
+      "age_days": 4,
+      "date_found": "2026-12-18",
       "score": 100,
       "score_breakdown": {
         "react": 25,
         "location": 20,
-        "fresh": 15,
+        "fresh": 10,
         "ai": 10,
         "salary": 5
       },
       "is_new": false
     },
     {
-      "id": "jobicy-169281",
-      "name": "Senior Engineer, Scientific Software and Developer Platform, Modeling and Simulation",
-      "company": "Kairos Power",
-      "url": "https://jobicy.com/jobs/169281-senior-engineer-scientific-software-and-developer-platform-modeling-and-simulation",
-      "source": "Jobicy",
-      "location": "USA",
+      "id": "arbeitnow-remote-product-engineer-web-germany-196248",
+      "name": "Product Engineer (Web)",
+      "company": "Searoutes",
+      "url": "https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248",
+      "source": "Arbeitnow",
+      "location": "Germany",
       "workplace": "Remote",
-      "job_type": "",
-      "experience_years": "Senior",
+      "experience_years": "",
       "skills": [
-        "Software Engineering",
-        "Full-Time"
+        "Engineering",
+        "Logistics and Supply Chain",
+        "Tech",
+        "Remote"
       ],
       "salary": "",
-      "description_excerpt": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through the commercialization of the fluoride-salt-cooled, high-temperature reactor (FHR) that can&hellip;",
-      "date_posted": "2026-12-16",
+      "description_excerpt": "<p>We are looking for a Product Engineer (Web) to join our Product Engineering team and contribute to the development and continuous improvement of our web platform.</p><p>This role combines strong frontend engineering skills with a product-oriented mindset. You will be responsible for building and maintaining user-facing web applications using React and TypeScript, while actively contributing to product strategy, UX decisions and technical discussions.</p><p>Beyond implementation, you will work",
+      "date_posted": "2026-12-17",
       "age_days": 1,
-      "date_found": "2026-12-17",
+      "date_found": "2026-12-18",
       "score": 100,
       "score_breakdown": {
         "react": 25,
+        "typescript": 10,
         "location": 20,
-        "fresh": 15,
-        "founding": 10,
-        "senior_ic": 5
+        "fresh": 15
       },
-      "is_new": false
+      "is_new": true
     },
     {
       "id": "linkedin-4492694644",
@@ -96,8 +96,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-15",
-      "age_days": 2,
-      "date_found": "2026-12-17",
+      "age_days": 3,
+      "date_found": "2026-12-18",
       "score": 95,
       "score_breakdown": {
         "react": 25,
@@ -108,161 +108,10 @@
       "is_new": false
     },
     {
-      "id": "jobicy-169475",
-      "name": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
-      "company": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
-      "source": "Jobicy",
-      "location": "Bulgaria,  Czechia,  Denmark,  Germany,  Hungary,  Ireland,  Sweden,  Switzerland,  UAE,  UK",
-      "workplace": "Remote",
-      "job_type": "",
-      "experience_years": "Any",
-      "skills": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "salary": "",
-      "description_excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of&hellip;",
-      "date_posted": "2026-12-16",
-      "age_days": 1,
-      "date_found": "2026-12-17",
-      "score": 85,
-      "score_breakdown": {
-        "location": 20,
-        "fresh": 15,
-        "ai": 10,
-        "founding": 10
-      },
-      "is_new": true
-    },
-    {
-      "id": "jobicy-169473",
-      "name": "Full-Stack Engineer (Front-End Leaning) - Poland",
-      "company": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland",
-      "source": "Jobicy",
-      "location": "Poland",
-      "workplace": "Remote",
-      "job_type": "",
-      "experience_years": "Any",
-      "skills": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "salary": "",
-      "description_excerpt": "ElevenLabs was founded by two Poles, and we're now building our strongest engineering teams in Poland. Teams here own products used by millions and some of the hardest problems in AI, with the autonomy to set direction and ship fast. We back our people in becoming recognised technical pioneers whose work is seen worldwide. If&hellip;",
-      "date_posted": "2026-12-16",
-      "age_days": 1,
-      "date_found": "2026-12-17",
-      "score": 85,
-      "score_breakdown": {
-        "typescript": 10,
-        "location": 20,
-        "fresh": 15,
-        "founding": 10
-      },
-      "is_new": true
-    },
-    {
-      "id": "linkedin-4495483824",
-      "name": "Frontend Lead – React Native",
-      "company": "QNBeyond Plus",
-      "url": "https://eg.linkedin.com/jobs/view/frontend-lead-–-react-native-at-qnbeyond-plus-4495483824",
-      "source": "LinkedIn",
-      "location": "Cairo, Egypt",
-      "workplace": "On-site",
-      "job_type": "",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "2026-12-03",
-      "age_days": 14,
-      "date_found": "2026-12-17",
-      "score": 80,
-      "score_breakdown": {
-        "react": 25,
-        "location": 20,
-        "fresh": 5
-      },
-      "is_new": false
-    },
-    {
-      "id": "linkedin-4502111060",
-      "name": "Lead Frontend Engineer",
-      "company": "First.tech Group",
-      "url": "https://eg.linkedin.com/jobs/view/lead-frontend-engineer-at-first-tech-group-4502111060",
-      "source": "LinkedIn",
-      "location": "Cairo, Egypt",
-      "workplace": "On-site",
-      "job_type": "",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "2026-12-16",
-      "age_days": 1,
-      "date_found": "2026-12-17",
-      "score": 65,
-      "score_breakdown": {
-        "location": 20,
-        "fresh": 15
-      },
-      "is_new": false
-    },
-    {
-      "id": "linkedin-4498963503",
-      "name": "Senior Frontend Engineer (UI/UX)",
-      "company": "SSC HR Solutions",
-      "url": "https://eg.linkedin.com/jobs/view/senior-frontend-engineer-ui-ux-at-ssc-hr-solutions-4498963503",
-      "source": "LinkedIn",
-      "location": "Cairo, Cairo, Egypt",
-      "workplace": "On-site",
-      "job_type": "",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "2026-12-06",
-      "age_days": 11,
-      "date_found": "2026-12-17",
-      "score": 60,
-      "score_breakdown": {
-        "location": 20,
-        "fresh": 5,
-        "senior_ic": 5
-      },
-      "is_new": false
-    },
-    {
-      "id": "linkedin-4491806194",
-      "name": "Senior Front-End Engineer",
-      "company": "Wiley",
-      "url": "https://jo.linkedin.com/jobs/view/senior-front-end-engineer-at-wiley-4491806194",
-      "source": "LinkedIn",
-      "location": "Amman, Amman, Jordan",
-      "workplace": "On-site",
-      "job_type": "",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "2026-12-09",
-      "age_days": 8,
-      "date_found": "2026-12-17",
-      "score": 60,
-      "score_breakdown": {
-        "location_mena": 20,
-        "fresh": 5,
-        "senior_ic": 5
-      },
-      "is_new": false
-    },
-    {
-      "id": "vuejobs-1868420504",
-      "name": "Front End DeveloperClark OutsourcingAngeles City, PhilippinesVue-firstNuxt.jsFrontendremotefull-timemid-level22 days ago",
-      "company": "Logo of Clark Outsourcing",
-      "url": "https://vuejobs.com/jobs/clark-outsourcing-front-end-developer",
+      "id": "vuejobs-2230657465",
+      "name": "Vue.js Front-End EngineerCompany hiddenSan Marco, United StatesVue-firstFrontendremotefull-timesenior$115-165K/yr3 days agoPRO only",
+      "company": "Flag of United States",
+      "url": "https://vuejobs.com/jobs/bright-vision-technologies-vue-js-front-end-engineer-2",
       "source": "VueJobs",
       "location": "remote",
       "workplace": "Remote",
@@ -272,13 +121,36 @@
       "description_excerpt": "",
       "date_posted": "",
       "age_days": null,
-      "date_found": "2026-12-17",
+      "date_found": "2026-12-18",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-2557140421",
+      "name": "【Engineer】フロントエンドエンジニア（テックリード/EM）株式会社LITALICOTokyo, JapanVue-firstNuxt.jsFrontendremoteon-sitefull-time¥6-8M/yr30 days ago",
+      "company": "Logo of 株式会社LITALICO",
+      "url": "https://vuejobs.com/jobs/litalico-engineer-em",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-18",
       "score": 30,
       "score_breakdown": {
         "location": 20,
         "vue_only": -20
       },
-      "is_new": true
+      "is_new": false
     }
   ]
 }

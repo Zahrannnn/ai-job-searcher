@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T06:59:44.905489+00:00",
-  "total_unique": 690,
+  "last_updated": "2026-12-18T06:23:04.686509+00:00",
+  "total_unique": 692,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -19076,6 +19076,58 @@
       "score": 30,
       "score_breakdown": {
         "location": 20,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "arbeitnow-remote-product-engineer-web-germany-196248",
+      "name": "Product Engineer (Web)",
+      "company": "Searoutes",
+      "url": "https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248",
+      "source": "Arbeitnow",
+      "location": "Germany",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [
+        "Engineering",
+        "Logistics and Supply Chain",
+        "Tech",
+        "Remote"
+      ],
+      "salary": "",
+      "description_excerpt": "<p>We are looking for a Product Engineer (Web) to join our Product Engineering team and contribute to the development and continuous improvement of our web platform.</p><p>This role combines strong frontend engineering skills with a product-oriented mindset. You will be responsible for building and maintaining user-facing web applications using React and TypeScript, while actively contributing to product strategy, UX decisions and technical discussions.</p><p>Beyond implementation, you will work",
+      "date_posted": "2026-12-17",
+      "age_days": 1,
+      "date_found": "2026-12-18",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-2230657465",
+      "name": "Vue.js Front-End EngineerCompany hiddenSan Marco, United StatesVue-firstFrontendremotefull-timesenior$115-165K/yr3 days agoPRO only",
+      "company": "Flag of United States",
+      "url": "https://vuejobs.com/jobs/bright-vision-technologies-vue-js-front-end-engineer-2",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-18",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
         "vue_only": -20
       },
       "is_new": true
