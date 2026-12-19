@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-18T06:23:04.682092+00:00",
-  "total_items": 5,
-  "new_count": 2,
+  "last_run": "2026-12-19T06:00:21.425176+00:00",
+  "total_items": 9,
+  "new_count": 1,
   "items": [
     {
       "id": "remotive-2069746",
@@ -41,8 +41,8 @@
       "salary": "$170k - $200k",
       "description_excerpt": "<p class=\"h1\" dir=\"ltr\" style=\"line-height: 1.38; background-color: #ffffff; margin-top: 24pt; margin-bottom: 0pt; padding: 0pt 0pt 6pt 0pt;\"><span style=\"color: #000000; font-weight: bold; white-space-collapse: preserve;\">About Mitre Media</span></p>\n<p dir=\"ltr\" style=\"line-height: 1.38; background-color: #ffffff; margin-top: 0pt; margin-bottom: 0pt; padding: 0pt 0pt 18pt 0pt;\"><span style=\"color: #000000; background-color: transparent; font-weight: 400; font-style: normal; font-variant: norma",
       "date_posted": "2026-12-14",
-      "age_days": 4,
-      "date_found": "2026-12-18",
+      "age_days": 5,
+      "date_found": "2026-12-19",
       "score": 100,
       "score_breakdown": {
         "react": 25,
@@ -54,25 +54,23 @@
       "is_new": false
     },
     {
-      "id": "arbeitnow-remote-product-engineer-web-germany-196248",
-      "name": "Product Engineer (Web)",
-      "company": "Searoutes",
-      "url": "https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248",
+      "id": "arbeitnow-mobile-engineer-react-native-100-remote-worldwide-united-kindom-458084",
+      "name": "Mobile Engineer - React Native (100% Remote) - Worldwide",
+      "company": "Tether Operations Limited",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/mobile-engineer-react-native-100-remote-worldwide-united-kindom-458084",
       "source": "Arbeitnow",
-      "location": "Germany",
+      "location": "Remote job",
       "workplace": "Remote",
       "experience_years": "",
       "skills": [
         "Engineering",
-        "Logistics and Supply Chain",
-        "Tech",
         "Remote"
       ],
       "salary": "",
-      "description_excerpt": "<p>We are looking for a Product Engineer (Web) to join our Product Engineering team and contribute to the development and continuous improvement of our web platform.</p><p>This role combines strong frontend engineering skills with a product-oriented mindset. You will be responsible for building and maintaining user-facing web applications using React and TypeScript, while actively contributing to product strategy, UX decisions and technical discussions.</p><p>Beyond implementation, you will work",
-      "date_posted": "2026-12-17",
+      "description_excerpt": "<p><strong><em>Join Tether and Shape the Future of Digital Finance</em></strong></p><p>At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all",
+      "date_posted": "2026-12-18",
       "age_days": 1,
-      "date_found": "2026-12-18",
+      "date_found": "2026-12-19",
       "score": 100,
       "score_breakdown": {
         "react": 25,
@@ -96,59 +94,167 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-15",
-      "age_days": 3,
-      "date_found": "2026-12-18",
-      "score": 95,
+      "age_days": 4,
+      "date_found": "2026-12-19",
+      "score": 90,
       "score_breakdown": {
         "react": 25,
         "location": 20,
-        "fresh": 15,
+        "fresh": 10,
         "senior_ic": 5
       },
       "is_new": false
     },
     {
-      "id": "vuejobs-2230657465",
-      "name": "Vue.js Front-End EngineerCompany hiddenSan Marco, United StatesVue-firstFrontendremotefull-timesenior$115-165K/yr3 days agoPRO only",
-      "company": "Flag of United States",
-      "url": "https://vuejobs.com/jobs/bright-vision-technologies-vue-js-front-end-engineer-2",
-      "source": "VueJobs",
-      "location": "remote",
+      "id": "jobicy-163099",
+      "name": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
+      "company": "Mozilla",
+      "url": "https://jobicy.com/jobs/163099-staff-performance-engineer-javascript-engine-spidermonkey",
+      "source": "Jobicy",
+      "location": "France",
       "workplace": "Remote",
-      "experience_years": "",
-      "skills": [],
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
       "salary": "",
-      "description_excerpt": "",
-      "date_posted": "",
-      "age_days": null,
-      "date_found": "2026-12-18",
-      "score": 35,
+      "description_excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology&hellip;",
+      "date_posted": "2026-12-19",
+      "age_days": 0,
+      "date_found": "2026-12-19",
+      "score": 75,
       "score_breakdown": {
+        "typescript": 10,
         "location": 20,
-        "senior_ic": 5,
-        "vue_only": -20
+        "fresh": 15
       },
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "vuejobs-2557140421",
-      "name": "【Engineer】フロントエンドエンジニア（テックリード/EM）株式会社LITALICOTokyo, JapanVue-firstNuxt.jsFrontendremoteon-sitefull-time¥6-8M/yr30 days ago",
-      "company": "Logo of 株式会社LITALICO",
-      "url": "https://vuejobs.com/jobs/litalico-engineer-em",
-      "source": "VueJobs",
-      "location": "remote",
+      "id": "jobicy-153449",
+      "name": "Software Engineer - Auth",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/153449-software-engineer-auth",
+      "source": "Jobicy",
+      "location": "Anywhere",
       "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Any",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the role Auth, written in Go (server) and with client libraries for TypeScript, SSR and for&hellip;",
+      "date_posted": "2026-12-19",
+      "age_days": 0,
+      "date_found": "2026-12-19",
+      "score": 75,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": false
+    },
+    {
+      "id": "jobicy-155665",
+      "name": "Full Stack Developer (Frontend-Focused) - Mexico",
+      "company": "Brafton",
+      "url": "https://jobicy.com/jobs/155665-full-stack-developer-frontend-focused-mexico",
+      "source": "Jobicy",
+      "location": "Mexico",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Contract"
+      ],
+      "salary": "",
+      "description_excerpt": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and content to drive SEO, social engagement and leads for our clients. Our teams continuously build expertise across new media&hellip;",
+      "date_posted": "2026-12-19",
+      "age_days": 0,
+      "date_found": "2026-12-19",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": false
+    },
+    {
+      "id": "jobicy-155661",
+      "name": "Full Stack Developer (Frontend-Focused) - Brazil",
+      "company": "Brafton",
+      "url": "https://jobicy.com/jobs/155661-full-stack-developer-frontend-focused-brazil",
+      "source": "Jobicy",
+      "location": "Brazil",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Contract"
+      ],
+      "salary": "",
+      "description_excerpt": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and content to drive SEO, social engagement and leads for our clients. Our teams continuously build expertise across new media&hellip;",
+      "date_posted": "2026-12-19",
+      "age_days": 0,
+      "date_found": "2026-12-19",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": false
+    },
+    {
+      "id": "linkedin-4502111060",
+      "name": "Lead Frontend Engineer",
+      "company": "First.tech Group",
+      "url": "https://eg.linkedin.com/jobs/view/lead-frontend-engineer-at-first-tech-group-4502111060",
+      "source": "LinkedIn",
+      "location": "Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
       "experience_years": "",
       "skills": [],
       "salary": "",
       "description_excerpt": "",
-      "date_posted": "",
-      "age_days": null,
-      "date_found": "2026-12-18",
-      "score": 30,
+      "date_posted": "2026-12-16",
+      "age_days": 3,
+      "date_found": "2026-12-19",
+      "score": 65,
       "score_breakdown": {
         "location": 20,
-        "vue_only": -20
+        "fresh": 15
+      },
+      "is_new": false
+    },
+    {
+      "id": "linkedin-4498963503",
+      "name": "Senior Frontend Engineer (UI/UX)",
+      "company": "SSC HR Solutions",
+      "url": "https://eg.linkedin.com/jobs/view/senior-frontend-engineer-ui-ux-at-ssc-hr-solutions-4498963503",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-06",
+      "age_days": 13,
+      "date_found": "2026-12-19",
+      "score": 60,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 5,
+        "senior_ic": 5
       },
       "is_new": false
     }

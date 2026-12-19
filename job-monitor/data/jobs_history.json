@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T06:23:04.686509+00:00",
-  "total_unique": 692,
+  "last_updated": "2026-12-19T06:00:21.430869+00:00",
+  "total_unique": 693,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -19129,6 +19129,33 @@
         "location": 20,
         "senior_ic": 5,
         "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "arbeitnow-mobile-engineer-react-native-100-remote-worldwide-united-kindom-458084",
+      "name": "Mobile Engineer - React Native (100% Remote) - Worldwide",
+      "company": "Tether Operations Limited",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/mobile-engineer-react-native-100-remote-worldwide-united-kindom-458084",
+      "source": "Arbeitnow",
+      "location": "Remote job",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [
+        "Engineering",
+        "Remote"
+      ],
+      "salary": "",
+      "description_excerpt": "<p><strong><em>Join Tether and Shape the Future of Digital Finance</em></strong></p><p>At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all",
+      "date_posted": "2026-12-18",
+      "age_days": 1,
+      "date_found": "2026-12-19",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15
       },
       "is_new": true
     }

@@ -1,33 +1,49 @@
 # Job Monitor Report
 
-- **Last run:** 2026-12-18T06:23:04.682092+00:00
-- **Total items found:** 5
-- **New since last run:** 2
-- **Alert threshold (score ≥ 70):** 3 items
+- **Last run:** 2026-12-19T06:00:21.425176+00:00
+- **Total items found:** 9
+- **New since last run:** 1
+- **Alert threshold (score ≥ 70):** 5 items
 
-## Top 3 matches (score ≥ 70)
+## Top 5 matches (score ≥ 70)
 
 ### Tech Lead Full-Stack Rails Engineer @ Mitre Media
-- **Score:** 100/100 — **USA, Canada, USA timezones** (4d ago) — Remote
+- **Score:** 100/100 — **USA, Canada, USA timezones** (5d ago) — Remote
 - **Source:** Remotive
 - **Skills:** api, CSS, docker, elasticsearch, fullstack
 - **Apply:** https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746
 - **Score breakdown:** react=+25, location=+20, fresh=+10, ai=+10, salary=+5
 
-### Product Engineer (Web) @ Searoutes
-- **Score:** 100/100 — **Germany** (1d ago) — Remote
+### Mobile Engineer - React Native (100% Remote) - Worldwide @ Tether Operations Limited
+- **Score:** 100/100 — **Remote job** (1d ago) — Remote
 - **Source:** Arbeitnow
-- **Skills:** Engineering, Logistics and Supply Chain, Tech, Remote
-- **Apply:** https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248
+- **Skills:** Engineering, Remote
+- **Apply:** https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/mobile-engineer-react-native-100-remote-worldwide-united-kindom-458084
 - **Score breakdown:** react=+25, typescript=+10, location=+20, fresh=+15
 
 ### ETIC, Full Stack Developer (Python+React) - Senior Associate @ PwC Egypt Technology and Innovation Centre (ETIC)
-- **Score:** 95/100 — **Cairo, Cairo, Egypt** (3d ago) — On-site
+- **Score:** 90/100 — **Cairo, Cairo, Egypt** (4d ago) — On-site
 - **Source:** LinkedIn
 - **Apply:** https://eg.linkedin.com/jobs/view/etic-full-stack-developer-python+react-senior-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4492694644
-- **Score breakdown:** react=+25, location=+20, fresh=+15, senior_ic=+5
+- **Score breakdown:** react=+25, location=+20, fresh=+10, senior_ic=+5
 
-## Below threshold (next 2)
+### Staff Performance Engineer, JavaScript Engine (SpiderMonkey) @ Mozilla
+- **Score:** 75/100 — **France** (0d ago) — Remote
+- **Source:** Jobicy
+- **Skills:** Software Engineering, Full-Time
+- **Apply:** https://jobicy.com/jobs/163099-staff-performance-engineer-javascript-engine-spidermonkey
+- **Score breakdown:** typescript=+10, location=+20, fresh=+15
 
-- **35/100** — Vue.js Front-End EngineerCompany hiddenSan Marco, United StatesVue-firstFrontendremotefull-timesenior$115-165K/yr3 days agoPRO only @ Flag of United States (remote) — https://vuejobs.com/jobs/bright-vision-technologies-vue-js-front-end-engineer-2
-- **30/100** — 【Engineer】フロントエンドエンジニア（テックリード/EM）株式会社LITALICOTokyo, JapanVue-firstNuxt.jsFrontendremoteon-sitefull-time¥6-8M/yr30 days ago @ Logo of 株式会社LITALICO (remote) — https://vuejobs.com/jobs/litalico-engineer-em
+### Software Engineer - Auth @ Supabase
+- **Score:** 75/100 — **Anywhere** (0d ago) — Remote
+- **Source:** Jobicy
+- **Skills:** Software Engineering, Full-Time
+- **Apply:** https://jobicy.com/jobs/153449-software-engineer-auth
+- **Score breakdown:** typescript=+10, location=+20, fresh=+15
+
+## Below threshold (next 4)
+
+- **65/100** — Full Stack Developer (Frontend-Focused) - Mexico @ Brafton (Mexico) — https://jobicy.com/jobs/155665-full-stack-developer-frontend-focused-mexico
+- **65/100** — Full Stack Developer (Frontend-Focused) - Brazil @ Brafton (Brazil) — https://jobicy.com/jobs/155661-full-stack-developer-frontend-focused-brazil
+- **65/100** — Lead Frontend Engineer @ First.tech Group (Cairo, Egypt) — https://eg.linkedin.com/jobs/view/lead-frontend-engineer-at-first-tech-group-4502111060
+- **60/100** — Senior Frontend Engineer (UI/UX) @ SSC HR Solutions (Cairo, Cairo, Egypt) — https://eg.linkedin.com/jobs/view/senior-frontend-engineer-ui-ux-at-ssc-hr-solutions-4498963503
