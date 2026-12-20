@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T06:00:21.430869+00:00",
-  "total_unique": 693,
+  "last_updated": "2026-12-20T05:59:32.940752+00:00",
+  "total_unique": 699,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -19153,6 +19153,163 @@
       "score": 100,
       "score_breakdown": {
         "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-170012",
+      "name": "Frontend Software Engineer",
+      "company": "Newsweek",
+      "url": "https://jobicy.com/jobs/170012-frontend-software-engineer-4",
+      "source": "Jobicy",
+      "location": "UK",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Any",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York City, Newsweek also publishes international editions in EMEA and Asia.&hellip;",
+      "date_posted": "2026-12-19",
+      "age_days": 1,
+      "date_found": "2026-12-20",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-169990",
+      "name": "Sr. Full Stack Developer",
+      "company": "hatch I.T.",
+      "url": "https://jobicy.com/jobs/169990-sr-full-stack-developer",
+      "source": "Jobicy",
+      "location": "USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "hatch I.T. is partnering with Expression to find a Senior Full Stack Developer. See details below: About The Role: Expression is seeking a highly skilled and experienced Senior Full Stack Developer with a passion for technology and problem-solving to join their team. The ideal candidate should be proficient in both front-end and back-end development, with&hellip;",
+      "date_posted": "2026-12-19",
+      "age_days": 1,
+      "date_found": "2026-12-20",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "arbeitnow-remote-frontend-developer-data-visualisation-english-and-french-france-95032",
+      "name": "Frontend Developer (Data Visualisation) (English and French)",
+      "company": "Intetics 2",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
+      "source": "Arbeitnow",
+      "location": "France",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [
+        "Information Technology and Services",
+        "Remote"
+      ],
+      "salary": "",
+      "description_excerpt": "<p>Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Frontend Developer (Data Visualisation) to join our team and provide exceptional customer support.</p><p></p><p>Project Description</p><p>The specialist will create intuitive, accessible interfaces that make complex data easier to explore and unders",
+      "date_posted": "2026-12-19",
+      "age_days": 1,
+      "date_found": "2026-12-20",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-2748853320",
+      "name": "Senior Staff Engineer, E-commerce (AI-Native)Company hiddenSan Francisco, United StatesVue-firstFrontendremotefull-timesenior$220-230K/yr4 days agoPRO only",
+      "company": "Flag of United States",
+      "url": "https://vuejobs.com/jobs/madison-reed-senior-staff-engineer-e-commerce-ai-native",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-20",
+      "score": 30,
+      "score_breakdown": {
+        "location": 20,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-client-first-technologies-7008329",
+      "name": "Full Stack Developer, Junior",
+      "company": "Client First Technologies",
+      "url": "https://himalayas.app/companies/client-first-technologies/jobs/full-stack-developer-junior?utm_source=api",
+      "source": "Himalayas",
+      "location": "United States",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Entry-level",
+      "skills": [
+        "Full-Stack-Developer",
+        "Software-Developer",
+        "Web-Developer",
+        "Front-End-Developer"
+      ],
+      "salary": "",
+      "description_excerpt": "Overview Client First Technologies is seeking a Junior Full Stack Developer to provide software development and testing support for a Federal customer's enterprise workflow platform.",
+      "date_posted": "2026-12-20",
+      "age_days": 0,
+      "date_found": "2026-12-20",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-baufest-6115595",
+      "name": "FullStack Tech Lead (Python + JavaScript/TypeScript)",
+      "company": "Baufest",
+      "url": "https://himalayas.app/companies/baufest/jobs/fullstack-tech-lead-python-javascript-typescript?utm_source=api",
+      "source": "Himalayas",
+      "location": "Mexico",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Senior",
+      "skills": [
+        "Full-Stack-Developer",
+        "Technical-Lead",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Front-End-Developer"
+      ],
+      "salary": "",
+      "description_excerpt": "En Baufest, nuestra misión es mejorar la vida con tecnología, generando un impacto positivo en la sociedad.",
+      "date_posted": "2026-12-20",
+      "age_days": 0,
+      "date_found": "2026-12-20",
+      "score": 75,
+      "score_breakdown": {
         "typescript": 10,
         "location": 20,
         "fresh": 15
