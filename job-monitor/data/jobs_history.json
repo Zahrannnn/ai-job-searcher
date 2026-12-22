@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T07:01:18.890799+00:00",
-  "total_unique": 702,
+  "last_updated": "2026-12-22T07:26:36.323777+00:00",
+  "total_unique": 706,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -19393,6 +19393,127 @@
         "location": 20,
         "fresh": 15,
         "ai": 10,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-micro1-6276687",
+      "name": "Frontend Engineer",
+      "company": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "workplace": "Remote",
+      "job_type": "Contractor",
+      "experience_years": "Mid-level",
+      "skills": [
+        "Frontend-Engineer",
+        "Web-Frontend-Engineer",
+        "Front-End-Software-Engineer",
+        "Software-Engineer-Frontend",
+        "Frontend-Web-Software-Engineer",
+        "React-Frontend-Engineer",
+        "Front-End-Developer",
+        "Frontend-Full-Stack-Engineer",
+        "Frontend-Engineer-(Angular)",
+        "React-Developer"
+      ],
+      "salary": "65-120 USD",
+      "description_excerpt": "Job Title: Frontend Engineer Job Type: Contract Location: Remote micro1 is engaging skilled Frontend Engineers to support a customer's innovative AI research project.",
+      "date_posted": "2026-12-22",
+      "age_days": 0,
+      "date_found": "2026-12-22",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15,
+        "ai": 10,
+        "salary": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-micro1-9292216",
+      "name": "Full Stack Developer",
+      "company": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "workplace": "Remote",
+      "job_type": "Contractor",
+      "experience_years": "Mid-level",
+      "skills": [
+        "Full-Stack-Developer",
+        "Full-Stack-Software-Developer",
+        "Full-Stack-Web-Developer",
+        "Full-Stack-Engineer",
+        "Fullstack-Development",
+        "Full-Stack-JavaScript-Developer",
+        "Full-Stack",
+        "Full-Stack-Web-Development",
+        "Full-Stack-Developer-(JavaScript-PHP)",
+        "Developer"
+      ],
+      "salary": "65-120 USD",
+      "description_excerpt": "Job Title: Full Stack Developer Job Type: Contractor Location: Remote micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project.",
+      "date_posted": "2026-12-22",
+      "age_days": 0,
+      "date_found": "2026-12-22",
+      "score": 55,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "ai": 10,
+        "salary": 5,
+        "php_only": -25
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4504584689",
+      "name": "Staff Software Engineer - Frontend",
+      "company": "Procore Technologies",
+      "url": "https://eg.linkedin.com/jobs/view/staff-software-engineer-frontend-at-procore-technologies-4504584689",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-21",
+      "age_days": 1,
+      "date_found": "2026-12-22",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4504591566",
+      "name": "Senior ServiceNow Front-End / UI Builder Developer",
+      "company": "Valleysoft | Center of Excellence",
+      "url": "https://eg.linkedin.com/jobs/view/senior-servicenow-front-end-ui-builder-developer-at-valleysoft-center-of-excellence-4504591566",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-20",
+      "age_days": 2,
+      "date_found": "2026-12-22",
+      "score": 70,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
         "senior_ic": 5
       },
       "is_new": true
