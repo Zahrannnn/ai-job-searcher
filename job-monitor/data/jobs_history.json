@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T07:26:36.323777+00:00",
-  "total_unique": 706,
+  "last_updated": "2026-12-23T06:58:50.999838+00:00",
+  "total_unique": 709,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -19515,6 +19515,75 @@
         "location": 20,
         "fresh": 15,
         "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-1878390062",
+      "name": "Senior JavaScript Developer-Vue | NodeSharesource Australia BPOVue-firstFull-stackremotefull-timesenior1 month ago",
+      "company": "Logo of Sharesource Australia BPO",
+      "url": "https://vuejobs.com/jobs/sharesource-australia-bpo-senior-javascript-developer-vue-node",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-23",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-3466406953",
+      "name": "Desenvolvedor(a) Front End SêniorClicksignVue-firstNuxt.jsFrontendremotefull-timesenior9 days ago",
+      "company": "Logo of Clicksign",
+      "url": "https://vuejobs.com/jobs/clicksign-desenvolvedor-a-front-end-senior-2",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-23",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-991514557",
+      "name": "Software DeveloperCompany hiddenSan Francisco, United StatesVue-plusFrontendremotefull-timesenior$265.8-292.4K/yr2 days agoPRO only",
+      "company": "Flag of United States",
+      "url": "https://vuejobs.com/jobs/tubi-software-developer",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-23",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
       },
       "is_new": true
     }

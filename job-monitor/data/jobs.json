@@ -1,44 +1,34 @@
 {
-  "last_run": "2026-12-22T07:26:36.317782+00:00",
-  "total_items": 11,
-  "new_count": 4,
+  "last_run": "2026-12-23T06:58:50.993985+00:00",
+  "total_items": 12,
+  "new_count": 3,
   "items": [
     {
-      "id": "himalayas-micro1-6276687",
-      "name": "Frontend Engineer",
-      "company": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api",
-      "source": "Himalayas",
-      "location": "Remote",
-      "workplace": "Remote",
-      "job_type": "Contractor",
-      "experience_years": "Mid-level",
-      "skills": [
-        "Frontend-Engineer",
-        "Web-Frontend-Engineer",
-        "Front-End-Software-Engineer",
-        "Software-Engineer-Frontend",
-        "Frontend-Web-Software-Engineer",
-        "React-Frontend-Engineer",
-        "Front-End-Developer",
-        "Frontend-Full-Stack-Engineer",
-        "Frontend-Engineer-(Angular)",
-        "React-Developer"
-      ],
-      "salary": "65-120 USD",
-      "description_excerpt": "Job Title: Frontend Engineer Job Type: Contract Location: Remote micro1 is engaging skilled Frontend Engineers to support a customer's innovative AI research project.",
-      "date_posted": "2026-12-22",
-      "age_days": 0,
-      "date_found": "2026-12-22",
+      "id": "linkedin-4502538287",
+      "name": "Senior Full Stack Software Engineer (.NET &amp; React/Next.js)",
+      "company": "OSSUS.ai",
+      "url": "https://eg.linkedin.com/jobs/view/senior-full-stack-software-engineer-net-react-next-js-at-ossus-ai-4502538287",
+      "source": "LinkedIn",
+      "location": "New Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-19",
+      "age_days": 4,
+      "date_found": "2026-12-23",
       "score": 100,
       "score_breakdown": {
         "react": 25,
+        "nextjs": 15,
         "location": 20,
-        "fresh": 15,
+        "fresh": 10,
         "ai": 10,
-        "salary": 5
+        "senior_ic": 5
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "remotive-2069746",
@@ -78,8 +68,8 @@
       "salary": "$170k - $200k",
       "description_excerpt": "<p class=\"h1\" dir=\"ltr\" style=\"line-height: 1.38; background-color: #ffffff; margin-top: 24pt; margin-bottom: 0pt; padding: 0pt 0pt 6pt 0pt;\"><span style=\"color: #000000; font-weight: bold; white-space-collapse: preserve;\">About Mitre Media</span></p>\n<p dir=\"ltr\" style=\"line-height: 1.38; background-color: #ffffff; margin-top: 0pt; margin-bottom: 0pt; padding: 0pt 0pt 18pt 0pt;\"><span style=\"color: #000000; background-color: transparent; font-weight: 400; font-style: normal; font-variant: norma",
       "date_posted": "2026-12-14",
-      "age_days": 8,
-      "date_found": "2026-12-22",
+      "age_days": 9,
+      "date_found": "2026-12-23",
       "score": 95,
       "score_breakdown": {
         "react": 25,
@@ -87,31 +77,6 @@
         "fresh": 5,
         "ai": 10,
         "salary": 5
-      },
-      "is_new": false
-    },
-    {
-      "id": "linkedin-4492694644",
-      "name": "ETIC, Full Stack Developer (Python+React) - Senior Associate",
-      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
-      "url": "https://eg.linkedin.com/jobs/view/etic-full-stack-developer-python+react-senior-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4492694644",
-      "source": "LinkedIn",
-      "location": "Cairo, Cairo, Egypt",
-      "workplace": "On-site",
-      "job_type": "",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "2026-12-15",
-      "age_days": 7,
-      "date_found": "2026-12-22",
-      "score": 90,
-      "score_breakdown": {
-        "react": 25,
-        "location": 20,
-        "fresh": 10,
-        "senior_ic": 5
       },
       "is_new": false
     },
@@ -129,8 +94,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-16",
-      "age_days": 6,
-      "date_found": "2026-12-22",
+      "age_days": 7,
+      "date_found": "2026-12-23",
       "score": 90,
       "score_breakdown": {
         "react": 25,
@@ -154,8 +119,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-16",
-      "age_days": 6,
-      "date_found": "2026-12-22",
+      "age_days": 7,
+      "date_found": "2026-12-23",
       "score": 75,
       "score_breakdown": {
         "location": 20,
@@ -179,15 +144,38 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-20",
-      "age_days": 2,
-      "date_found": "2026-12-22",
+      "age_days": 3,
+      "date_found": "2026-12-23",
       "score": 70,
       "score_breakdown": {
         "location": 20,
         "fresh": 15,
         "senior_ic": 5
       },
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "id": "linkedin-4496731068",
+      "name": "Deloitte Innovation Hub I Frontend Developer Senior Technical lead, Cairo, Egypt",
+      "company": "Deloitte",
+      "url": "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-frontend-developer-senior-technical-lead-cairo-egypt-at-deloitte-4496731068",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-22",
+      "age_days": 1,
+      "date_found": "2026-12-23",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": false
     },
     {
       "id": "linkedin-4504584689",
@@ -203,14 +191,14 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-21",
-      "age_days": 1,
-      "date_found": "2026-12-22",
+      "age_days": 2,
+      "date_found": "2026-12-23",
       "score": 65,
       "score_breakdown": {
         "location": 20,
         "fresh": 15
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "linkedin-4502111060",
@@ -226,8 +214,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-16",
-      "age_days": 6,
-      "date_found": "2026-12-22",
+      "age_days": 7,
+      "date_found": "2026-12-23",
       "score": 60,
       "score_breakdown": {
         "location": 20,
@@ -249,8 +237,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-09",
-      "age_days": 13,
-      "date_found": "2026-12-22",
+      "age_days": 14,
+      "date_found": "2026-12-23",
       "score": 60,
       "score_breakdown": {
         "location_mena": 20,
@@ -260,47 +248,10 @@
       "is_new": false
     },
     {
-      "id": "himalayas-micro1-9292216",
-      "name": "Full Stack Developer",
-      "company": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api",
-      "source": "Himalayas",
-      "location": "Remote",
-      "workplace": "Remote",
-      "job_type": "Contractor",
-      "experience_years": "Mid-level",
-      "skills": [
-        "Full-Stack-Developer",
-        "Full-Stack-Software-Developer",
-        "Full-Stack-Web-Developer",
-        "Full-Stack-Engineer",
-        "Fullstack-Development",
-        "Full-Stack-JavaScript-Developer",
-        "Full-Stack",
-        "Full-Stack-Web-Development",
-        "Full-Stack-Developer-(JavaScript-PHP)",
-        "Developer"
-      ],
-      "salary": "65-120 USD",
-      "description_excerpt": "Job Title: Full Stack Developer Job Type: Contractor Location: Remote micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project.",
-      "date_posted": "2026-12-22",
-      "age_days": 0,
-      "date_found": "2026-12-22",
-      "score": 55,
-      "score_breakdown": {
-        "location": 20,
-        "fresh": 15,
-        "ai": 10,
-        "salary": 5,
-        "php_only": -25
-      },
-      "is_new": true
-    },
-    {
-      "id": "vuejobs-498407927",
-      "name": "Frontend Engineering SupervisorUPSTARSKyiv, UkraineVue-firstNuxt.jsFrontendremotefull-timelead22 days ago",
-      "company": "Logo of UPSTARS",
-      "url": "https://vuejobs.com/jobs/upstars-frontend-engineering-supervisor",
+      "id": "vuejobs-1878390062",
+      "name": "Senior JavaScript Developer-Vue | NodeSharesource Australia BPOVue-firstFull-stackremotefull-timesenior1 month ago",
+      "company": "Logo of Sharesource Australia BPO",
+      "url": "https://vuejobs.com/jobs/sharesource-australia-bpo-senior-javascript-developer-vue-node",
       "source": "VueJobs",
       "location": "remote",
       "workplace": "Remote",
@@ -310,13 +261,60 @@
       "description_excerpt": "",
       "date_posted": "",
       "age_days": null,
-      "date_found": "2026-12-22",
-      "score": 30,
+      "date_found": "2026-12-23",
+      "score": 35,
       "score_breakdown": {
         "location": 20,
+        "senior_ic": 5,
         "vue_only": -20
       },
-      "is_new": false
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-3466406953",
+      "name": "Desenvolvedor(a) Front End SêniorClicksignVue-firstNuxt.jsFrontendremotefull-timesenior9 days ago",
+      "company": "Logo of Clicksign",
+      "url": "https://vuejobs.com/jobs/clicksign-desenvolvedor-a-front-end-senior-2",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-23",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-991514557",
+      "name": "Software DeveloperCompany hiddenSan Francisco, United StatesVue-plusFrontendremotefull-timesenior$265.8-292.4K/yr2 days agoPRO only",
+      "company": "Flag of United States",
+      "url": "https://vuejobs.com/jobs/tubi-software-developer",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-23",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
     }
   ]
 }
