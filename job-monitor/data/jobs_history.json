@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T06:58:50.999838+00:00",
-  "total_unique": 709,
+  "last_updated": "2026-12-24T07:13:24.929708+00:00",
+  "total_unique": 714,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -19584,6 +19584,145 @@
         "location": 20,
         "senior_ic": 5,
         "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-170993",
+      "name": "Full Stack Developer - Java & React (f/m/d)",
+      "company": "ecosio",
+      "url": "https://jobicy.com/jobs/170993-full-stack-developer-java-react-f-m-d-5",
+      "source": "Jobicy",
+      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Any",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). Our brand slogan is Connections That Work as we believe strong&hellip;",
+      "date_posted": "2026-12-24",
+      "age_days": 0,
+      "date_found": "2026-12-24",
+      "score": 90,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-ecosio-2103410",
+      "name": "Full Stack Developer - Java & React (f/m/d)",
+      "company": "ecosio",
+      "url": "https://himalayas.app/companies/ecosio/jobs/full-stack-developer-java-react-f-m-d?utm_source=api",
+      "source": "Himalayas",
+      "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, United Kingdom",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Mid-level",
+      "skills": [
+        "Full-Stack-Developer",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Front-End-Developer",
+        "Java-Developer"
+      ],
+      "salary": "",
+      "description_excerpt": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing.",
+      "date_posted": "2026-12-24",
+      "age_days": 0,
+      "date_found": "2026-12-24",
+      "score": 90,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-robusta-technology-group-11248885",
+      "name": "Senior React Engineer (TypeScript) - 6 to 12 months - Immediate Hire",
+      "company": "Robusta Technology Group",
+      "url": "https://himalayas.app/companies/robusta-technology-group/jobs/senior-react-engineer-typescript-6-to-12-months-immediate-hire?utm_source=api",
+      "source": "Himalayas",
+      "location": "Egypt",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Senior",
+      "skills": [
+        "Frontend-Engineer",
+        "React-Developer",
+        "TypeScript-Engineer"
+      ],
+      "salary": "",
+      "description_excerpt": "About the Role We are looking for a Senior React Developer to join an international delivery team supporting a growing technology platform.",
+      "date_posted": "2026-12-24",
+      "age_days": 0,
+      "date_found": "2026-12-24",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4505947498",
+      "name": "Senior Frontend Developer (React / TypeScript / Next.js)",
+      "company": "First.tech Group",
+      "url": "https://eg.linkedin.com/jobs/view/senior-frontend-developer-react-typescript-next-js-at-first-tech-group-4505947498",
+      "source": "LinkedIn",
+      "location": "Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-23",
+      "age_days": 1,
+      "date_found": "2026-12-24",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "nextjs": 15,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4504915364",
+      "name": "Senior Frontend Developer (React)",
+      "company": "Nexus Analytica",
+      "url": "https://eg.linkedin.com/jobs/view/senior-frontend-developer-react-at-nexus-analytica-4504915364",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-23",
+      "age_days": 1,
+      "date_found": "2026-12-24",
+      "score": 95,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
       },
       "is_new": true
     }
