@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T07:31:05.993317+00:00",
-  "total_unique": 718,
+  "last_updated": "2026-12-26T07:04:55.136924+00:00",
+  "total_unique": 725,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -19832,6 +19832,206 @@
       "score_breakdown": {
         "location": 20,
         "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-171614",
+      "name": "Founding Engineer",
+      "company": "Atomic",
+      "url": "https://jobicy.com/jobs/171614-founding-engineer-2",
+      "source": "Jobicy",
+      "location": "USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Atomic is building the clinical AI layer for specialists. Specialty care represents one of the most consequential and expensive decisions a patient makes, yet the infrastructure supporting specialist decisions remains fragmented, manual, and reactive. We’re changing that by building an AI-powered clinical workforce embedded directly within specialty practices. Our platform helps patients navigate complex decisions,&hellip;",
+      "date_posted": "2026-12-25",
+      "age_days": 1,
+      "date_found": "2026-12-26",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "ai": 10,
+        "founding": 10
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-171527",
+      "name": "Staff Software Engineer",
+      "company": "saas.group",
+      "url": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
+      "source": "Jobicy",
+      "location": "EMEA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "This role is part of our Prerender team, one of our growing brands at saas.group. For nearly a decade, Prerender has empowered marketers to create dynamic, complex sites at scale, making their JavaScript websites easily indexable by search engines. We eliminate indexing and crawling limitations, allowing our customers to gain the upper-hand on HTML sites&hellip;",
+      "date_posted": "2026-12-25",
+      "age_days": 1,
+      "date_found": "2026-12-26",
+      "score": 75,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "ai": 10
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-171478",
+      "name": "Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)",
+      "company": "Loadsmart",
+      "url": "https://jobicy.com/jobs/171478-senior-front-end-engineer-vue-js-typescript-remote-brazil",
+      "source": "Jobicy",
+      "location": "Brazil",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Contract"
+      ],
+      "salary": "",
+      "description_excerpt": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future of freight by helping shippers, brokers, warehouses and carriers to move more&hellip;",
+      "date_posted": "2026-12-25",
+      "age_days": 1,
+      "date_found": "2026-12-26",
+      "score": 60,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-3792465271",
+      "name": "AEM Front-End Lead DeveloperCompany hiddenVue-plusFrontendremotefull-timelead3 days agoPRO only",
+      "company": "",
+      "url": "https://vuejobs.com/jobs/northern-aem-front-end-lead-developer",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-26",
+      "score": 30,
+      "score_breakdown": {
+        "location": 20,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-masv-io-13791832",
+      "name": "GTM Engineer",
+      "company": "MASV",
+      "url": "https://himalayas.app/companies/masv-io/jobs/gtm-engineer?utm_source=api",
+      "source": "Himalayas",
+      "location": "Canada",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Mid-level",
+      "skills": [
+        "GTM-Engineer",
+        "Growth-Engineer",
+        "RevOps-Specialist",
+        "Front-End-Developer",
+        "Full-Stack-Marketing-Developer"
+      ],
+      "salary": "115000-130000 CAD",
+      "description_excerpt": "GTM Engineer 📍Canada | Fully Remote | EST Timezone Preferred About The Role We are looking for a technical, systems-minded Go-To-Market (GTM) Engineer to own, scale, and optimize the technical infrastructure powering our growth.",
+      "date_posted": "2026-12-26",
+      "age_days": 0,
+      "date_found": "2026-12-26",
+      "score": 70,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "salary": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-lexful-4325753",
+      "name": "Senior Full Stack Developer",
+      "company": "Lexful",
+      "url": "https://himalayas.app/companies/lexful/jobs/senior-full-stack-developer?utm_source=api",
+      "source": "Himalayas",
+      "location": "Canada",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Senior",
+      "skills": [
+        "Full-Stack-Developer",
+        "Full-Stack-Engineer",
+        "Backend-Engineer",
+        "Frontend-Engineer",
+        "Software-Engineer"
+      ],
+      "salary": "130000-150000 CAD",
+      "description_excerpt": "About Lexful Build the Future of KnowledgeOps.  At Lexful, we aren’t just building a tool; we are redefining how the Managed Service Provider (MSP) industry operates.",
+      "date_posted": "2026-12-26",
+      "age_days": 0,
+      "date_found": "2026-12-26",
+      "score": 75,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5,
+        "salary": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-ex-squared-latam-8021098",
+      "name": "Mid Full Stack Developer (.Net + Java + TypeScript)",
+      "company": "EX Squared LATAM",
+      "url": "https://himalayas.app/companies/ex-squared-latam/jobs/mid-full-stack-developer-net-java-typescript?utm_source=api",
+      "source": "Himalayas",
+      "location": "Costa Rica",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Mid-level",
+      "skills": [
+        "Full-Stack-Developer",
+        "Software-Developer",
+        "Web-Developer",
+        "Backend-Engineer",
+        "Front-End-Developer"
+      ],
+      "salary": "",
+      "description_excerpt": "At EX Squared LATAM, we connect talented technology professionals with exciting opportunities to work on innovative projects for international clients.",
+      "date_posted": "2026-12-26",
+      "age_days": 0,
+      "date_found": "2026-12-26",
+      "score": 50,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "net_only": -25
       },
       "is_new": true
     }

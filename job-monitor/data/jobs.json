@@ -1,15 +1,15 @@
 {
-  "last_run": "2026-12-25T07:31:05.990032+00:00",
+  "last_run": "2026-12-26T07:04:55.130870+00:00",
   "total_items": 14,
-  "new_count": 4,
+  "new_count": 7,
   "items": [
     {
-      "id": "jobicy-171176",
-      "name": "Senior Software Enginner (Full-stack Node + React)",
-      "company": "Airtm",
-      "url": "https://jobicy.com/jobs/171176-senior-software-enginner-full-stack-node-react-2",
+      "id": "jobicy-171614",
+      "name": "Founding Engineer",
+      "company": "Atomic",
+      "url": "https://jobicy.com/jobs/171614-founding-engineer-2",
       "source": "Jobicy",
-      "location": "LATAM",
+      "location": "USA",
       "workplace": "Remote",
       "job_type": "",
       "experience_years": "Senior",
@@ -18,46 +18,20 @@
         "Full-Time"
       ],
       "salary": "",
-      "description_excerpt": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in emerging markets, accessing the dollar economy is difficult. Cross-border payments are&hellip;",
-      "date_posted": "2026-12-24",
+      "description_excerpt": "Atomic is building the clinical AI layer for specialists. Specialty care represents one of the most consequential and expensive decisions a patient makes, yet the infrastructure supporting specialist decisions remains fragmented, manual, and reactive. We’re changing that by building an AI-powered clinical workforce embedded directly within specialty practices. Our platform helps patients navigate complex decisions,&hellip;",
+      "date_posted": "2026-12-25",
       "age_days": 1,
-      "date_found": "2026-12-25",
+      "date_found": "2026-12-26",
       "score": 100,
       "score_breakdown": {
         "react": 25,
         "typescript": 10,
         "location": 20,
         "fresh": 15,
-        "senior_ic": 5
+        "ai": 10,
+        "founding": 10
       },
       "is_new": true
-    },
-    {
-      "id": "linkedin-4505947498",
-      "name": "Senior Frontend Developer (React / TypeScript / Next.js)",
-      "company": "First.tech Group",
-      "url": "https://eg.linkedin.com/jobs/view/senior-frontend-developer-react-typescript-next-js-at-first-tech-group-4505947498",
-      "source": "LinkedIn",
-      "location": "Cairo, Egypt",
-      "workplace": "On-site",
-      "job_type": "",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "2026-12-23",
-      "age_days": 2,
-      "date_found": "2026-12-25",
-      "score": 100,
-      "score_breakdown": {
-        "react": 25,
-        "nextjs": 15,
-        "typescript": 10,
-        "location": 20,
-        "fresh": 15,
-        "senior_ic": 5
-      },
-      "is_new": false
     },
     {
       "id": "linkedin-4496724391",
@@ -73,41 +47,14 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-22",
-      "age_days": 3,
-      "date_found": "2026-12-25",
-      "score": 100,
-      "score_breakdown": {
-        "react": 25,
-        "nextjs": 15,
-        "location": 20,
-        "fresh": 15,
-        "senior_ic": 5
-      },
-      "is_new": false
-    },
-    {
-      "id": "linkedin-4502538287",
-      "name": "Senior Full Stack Software Engineer (.NET &amp; React/Next.js)",
-      "company": "OSSUS.ai",
-      "url": "https://eg.linkedin.com/jobs/view/senior-full-stack-software-engineer-net-react-next-js-at-ossus-ai-4502538287",
-      "source": "LinkedIn",
-      "location": "New Cairo, Cairo, Egypt",
-      "workplace": "On-site",
-      "job_type": "",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "2026-12-19",
-      "age_days": 6,
-      "date_found": "2026-12-25",
+      "age_days": 4,
+      "date_found": "2026-12-26",
       "score": 100,
       "score_breakdown": {
         "react": 25,
         "nextjs": 15,
         "location": 20,
         "fresh": 10,
-        "ai": 10,
         "senior_ic": 5
       },
       "is_new": false
@@ -150,8 +97,8 @@
       "salary": "$170k - $200k",
       "description_excerpt": "<p class=\"h1\" dir=\"ltr\" style=\"line-height: 1.38; background-color: #ffffff; margin-top: 24pt; margin-bottom: 0pt; padding: 0pt 0pt 6pt 0pt;\"><span style=\"color: #000000; font-weight: bold; white-space-collapse: preserve;\">About Mitre Media</span></p>\n<p dir=\"ltr\" style=\"line-height: 1.38; background-color: #ffffff; margin-top: 0pt; margin-bottom: 0pt; padding: 0pt 0pt 18pt 0pt;\"><span style=\"color: #000000; background-color: transparent; font-weight: 400; font-style: normal; font-variant: norma",
       "date_posted": "2026-12-14",
-      "age_days": 11,
-      "date_found": "2026-12-25",
+      "age_days": 12,
+      "date_found": "2026-12-26",
       "score": 95,
       "score_breakdown": {
         "react": 25,
@@ -176,8 +123,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-15",
-      "age_days": 10,
-      "date_found": "2026-12-25",
+      "age_days": 11,
+      "date_found": "2026-12-26",
       "score": 85,
       "score_breakdown": {
         "react": 25,
@@ -201,8 +148,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-16",
-      "age_days": 9,
-      "date_found": "2026-12-25",
+      "age_days": 10,
+      "date_found": "2026-12-26",
       "score": 85,
       "score_breakdown": {
         "react": 25,
@@ -213,12 +160,12 @@
       "is_new": false
     },
     {
-      "id": "jobicy-171214",
-      "name": "Engineering Manager (Frontend)",
-      "company": "ClickUp",
-      "url": "https://jobicy.com/jobs/171214-engineering-manager-frontend-2",
+      "id": "jobicy-171527",
+      "name": "Staff Software Engineer",
+      "company": "saas.group",
+      "url": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
       "source": "Jobicy",
-      "location": "USA",
+      "location": "EMEA",
       "workplace": "Remote",
       "job_type": "",
       "experience_years": "Senior",
@@ -227,10 +174,10 @@
         "Full-Time"
       ],
       "salary": "",
-      "description_excerpt": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and&hellip;",
-      "date_posted": "2026-12-24",
+      "description_excerpt": "This role is part of our Prerender team, one of our growing brands at saas.group. For nearly a decade, Prerender has empowered marketers to create dynamic, complex sites at scale, making their JavaScript websites easily indexable by search engines. We eliminate indexing and crawling limitations, allowing our customers to gain the upper-hand on HTML sites&hellip;",
+      "date_posted": "2026-12-25",
       "age_days": 1,
-      "date_found": "2026-12-25",
+      "date_found": "2026-12-26",
       "score": 75,
       "score_breakdown": {
         "location": 20,
@@ -240,105 +187,65 @@
       "is_new": true
     },
     {
-      "id": "jobicy-171105",
-      "name": "Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)",
-      "company": "Freestar",
-      "url": "https://jobicy.com/jobs/171105-senior-software-engineer-javascript-ad-tech-experience-required-remote-us-only-2",
-      "source": "Jobicy",
-      "location": "USA",
+      "id": "himalayas-lexful-4325753",
+      "name": "Senior Full Stack Developer",
+      "company": "Lexful",
+      "url": "https://himalayas.app/companies/lexful/jobs/senior-full-stack-developer?utm_source=api",
+      "source": "Himalayas",
+      "location": "Canada",
       "workplace": "Remote",
-      "job_type": "",
+      "job_type": "Full Time",
       "experience_years": "Senior",
       "skills": [
-        "Software Engineering",
-        "Full-Time"
+        "Full-Stack-Developer",
+        "Full-Stack-Engineer",
+        "Backend-Engineer",
+        "Frontend-Engineer",
+        "Software-Engineer"
       ],
-      "salary": "",
-      "description_excerpt": "About Freestar Freestar is a pioneering company that engineers best-in-class, cutting-edge solutions for website monetization. We achieve this by leveraging our industry-leading technology, vast data resources, and remarkable scale. Our mission is to empower Publishers to maximize their revenue potential seamlessly while freeing themselves from the burden of ad operations. This allows publishers to focus&hellip;",
-      "date_posted": "2026-12-24",
-      "age_days": 1,
-      "date_found": "2026-12-25",
+      "salary": "130000-150000 CAD",
+      "description_excerpt": "About Lexful Build the Future of KnowledgeOps.  At Lexful, we aren’t just building a tool; we are redefining how the Managed Service Provider (MSP) industry operates.",
+      "date_posted": "2026-12-26",
+      "age_days": 0,
+      "date_found": "2026-12-26",
+      "score": 75,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5,
+        "salary": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-masv-io-13791832",
+      "name": "GTM Engineer",
+      "company": "MASV",
+      "url": "https://himalayas.app/companies/masv-io/jobs/gtm-engineer?utm_source=api",
+      "source": "Himalayas",
+      "location": "Canada",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Mid-level",
+      "skills": [
+        "GTM-Engineer",
+        "Growth-Engineer",
+        "RevOps-Specialist",
+        "Front-End-Developer",
+        "Full-Stack-Marketing-Developer"
+      ],
+      "salary": "115000-130000 CAD",
+      "description_excerpt": "GTM Engineer 📍Canada | Fully Remote | EST Timezone Preferred About The Role We are looking for a technical, systems-minded Go-To-Market (GTM) Engineer to own, scale, and optimize the technical infrastructure powering our growth.",
+      "date_posted": "2026-12-26",
+      "age_days": 0,
+      "date_found": "2026-12-26",
       "score": 70,
       "score_breakdown": {
         "location": 20,
         "fresh": 15,
-        "senior_ic": 5
+        "salary": 5
       },
       "is_new": true
-    },
-    {
-      "id": "linkedin-4503070413",
-      "name": "Senior Frontend Developer",
-      "company": "Synmatch AI",
-      "url": "https://eg.linkedin.com/jobs/view/senior-frontend-developer-at-synmatch-ai-4503070413",
-      "source": "LinkedIn",
-      "location": "Egypt",
-      "workplace": "On-site",
-      "job_type": "",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "2026-12-16",
-      "age_days": 9,
-      "date_found": "2026-12-25",
-      "score": 70,
-      "score_breakdown": {
-        "location": 20,
-        "fresh": 5,
-        "ai": 10,
-        "senior_ic": 5
-      },
-      "is_new": false
-    },
-    {
-      "id": "jobicy-171053",
-      "name": "Front End Software Engineer, Consumer Engineering",
-      "company": "Reddit",
-      "url": "https://jobicy.com/jobs/171053-front-end-software-engineer-consumer-engineering-2",
-      "source": "Jobicy",
-      "location": "USA",
-      "workplace": "Remote",
-      "job_type": "",
-      "experience_years": "Entry-Level, Junior",
-      "skills": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "salary": "",
-      "description_excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit&hellip;",
-      "date_posted": "2026-12-24",
-      "age_days": 1,
-      "date_found": "2026-12-25",
-      "score": 65,
-      "score_breakdown": {
-        "location": 20,
-        "fresh": 15
-      },
-      "is_new": true
-    },
-    {
-      "id": "linkedin-4496731068",
-      "name": "Deloitte Innovation Hub I Frontend Developer Senior Technical lead, Cairo, Egypt",
-      "company": "Deloitte",
-      "url": "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-frontend-developer-senior-technical-lead-cairo-egypt-at-deloitte-4496731068",
-      "source": "LinkedIn",
-      "location": "Cairo, Cairo, Egypt",
-      "workplace": "On-site",
-      "job_type": "",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "2026-12-22",
-      "age_days": 3,
-      "date_found": "2026-12-25",
-      "score": 65,
-      "score_breakdown": {
-        "location": 20,
-        "fresh": 15
-      },
-      "is_new": false
     },
     {
       "id": "linkedin-4504591566",
@@ -354,8 +261,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-20",
-      "age_days": 5,
-      "date_found": "2026-12-25",
+      "age_days": 6,
+      "date_found": "2026-12-26",
       "score": 65,
       "score_breakdown": {
         "location": 20,
@@ -363,6 +270,35 @@
         "senior_ic": 5
       },
       "is_new": false
+    },
+    {
+      "id": "jobicy-171478",
+      "name": "Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)",
+      "company": "Loadsmart",
+      "url": "https://jobicy.com/jobs/171478-senior-front-end-engineer-vue-js-typescript-remote-brazil",
+      "source": "Jobicy",
+      "location": "Brazil",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Contract"
+      ],
+      "salary": "",
+      "description_excerpt": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future of freight by helping shippers, brokers, warehouses and carriers to move more&hellip;",
+      "date_posted": "2026-12-25",
+      "age_days": 1,
+      "date_found": "2026-12-26",
+      "score": 60,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
     },
     {
       "id": "linkedin-4504584689",
@@ -378,12 +314,87 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-21",
-      "age_days": 4,
-      "date_found": "2026-12-25",
+      "age_days": 5,
+      "date_found": "2026-12-26",
       "score": 60,
       "score_breakdown": {
         "location": 20,
         "fresh": 10
+      },
+      "is_new": false
+    },
+    {
+      "id": "himalayas-ex-squared-latam-8021098",
+      "name": "Mid Full Stack Developer (.Net + Java + TypeScript)",
+      "company": "EX Squared LATAM",
+      "url": "https://himalayas.app/companies/ex-squared-latam/jobs/mid-full-stack-developer-net-java-typescript?utm_source=api",
+      "source": "Himalayas",
+      "location": "Costa Rica",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Mid-level",
+      "skills": [
+        "Full-Stack-Developer",
+        "Software-Developer",
+        "Web-Developer",
+        "Backend-Engineer",
+        "Front-End-Developer"
+      ],
+      "salary": "",
+      "description_excerpt": "At EX Squared LATAM, we connect talented technology professionals with exciting opportunities to work on innovative projects for international clients.",
+      "date_posted": "2026-12-26",
+      "age_days": 0,
+      "date_found": "2026-12-26",
+      "score": 50,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "net_only": -25
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-3792465271",
+      "name": "AEM Front-End Lead DeveloperCompany hiddenVue-plusFrontendremotefull-timelead3 days agoPRO only",
+      "company": "",
+      "url": "https://vuejobs.com/jobs/northern-aem-front-end-lead-developer",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-26",
+      "score": 30,
+      "score_breakdown": {
+        "location": 20,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-2046476500",
+      "name": "Frontend Engineering SupervisorUPSTARSKyiv, UkraineVue-firstNuxt.jsFrontendremotefull-timelead26 days ago",
+      "company": "Logo of UPSTARS",
+      "url": "https://vuejobs.com/jobs/upstars-frontend-engineering-supervisor",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-26",
+      "score": 30,
+      "score_breakdown": {
+        "location": 20,
+        "vue_only": -20
       },
       "is_new": false
     }
