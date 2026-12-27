@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T07:04:55.136924+00:00",
-  "total_unique": 725,
+  "last_updated": "2026-12-27T06:57:21.943139+00:00",
+  "total_unique": 727,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -20032,6 +20032,66 @@
         "location": 20,
         "fresh": 15,
         "net_only": -25
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-172018",
+      "name": "Full Stack Web Engineer (Python & React)",
+      "company": "Oowlish Technology",
+      "url": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
+      "source": "Jobicy",
+      "location": "Argentina,  Brazil,  Mexico",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work&hellip;",
+      "date_posted": "2026-12-27",
+      "age_days": 0,
+      "date_found": "2026-12-27",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-exadel-4962748",
+      "name": "Senior Full-Stack Software Engineer (React, Node.js, TypeScript)",
+      "company": "Exadel",
+      "url": "https://himalayas.app/companies/exadel/jobs/senior-full-stack-software-engineer-react-node-js-typescript?utm_source=api",
+      "source": "Himalayas",
+      "location": "Brazil",
+      "workplace": "Remote",
+      "job_type": "Full Time",
+      "experience_years": "Senior",
+      "skills": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Front-End-Developer",
+        "Backend-Engineer",
+        "AI-Product-Engineer"
+      ],
+      "salary": "",
+      "description_excerpt": "Why Join Exadel We’re an AI-first global tech company with 25+ years of engineering leadership, 2,000+ team members, and 500+ active projects powering Fortune 500 clients, including HBO, Microsoft, Google, and Starbucks.",
+      "date_posted": "2026-12-27",
+      "age_days": 0,
+      "date_found": "2026-12-27",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
       },
       "is_new": true
     }
