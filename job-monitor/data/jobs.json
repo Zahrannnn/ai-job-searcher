@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-27T06:57:21.935801+00:00",
-  "total_items": 11,
-  "new_count": 2,
+  "last_run": "2026-12-28T07:54:16.933744+00:00",
+  "total_items": 9,
+  "new_count": 0,
   "items": [
     {
       "id": "jobicy-172018",
@@ -20,8 +20,8 @@
       "salary": "",
       "description_excerpt": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work&hellip;",
       "date_posted": "2026-12-27",
-      "age_days": 0,
-      "date_found": "2026-12-27",
+      "age_days": 1,
+      "date_found": "2026-12-28",
       "score": 100,
       "score_breakdown": {
         "react": 25,
@@ -29,39 +29,7 @@
         "location": 20,
         "fresh": 15
       },
-      "is_new": true
-    },
-    {
-      "id": "himalayas-exadel-4962748",
-      "name": "Senior Full-Stack Software Engineer (React, Node.js, TypeScript)",
-      "company": "Exadel",
-      "url": "https://himalayas.app/companies/exadel/jobs/senior-full-stack-software-engineer-react-node-js-typescript?utm_source=api",
-      "source": "Himalayas",
-      "location": "Brazil",
-      "workplace": "Remote",
-      "job_type": "Full Time",
-      "experience_years": "Senior",
-      "skills": [
-        "Full-Stack-Engineer",
-        "Software-Engineer",
-        "Front-End-Developer",
-        "Backend-Engineer",
-        "AI-Product-Engineer"
-      ],
-      "salary": "",
-      "description_excerpt": "Why Join Exadel We’re an AI-first global tech company with 25+ years of engineering leadership, 2,000+ team members, and 500+ active projects powering Fortune 500 clients, including HBO, Microsoft, Google, and Starbucks.",
-      "date_posted": "2026-12-27",
-      "age_days": 0,
-      "date_found": "2026-12-27",
-      "score": 100,
-      "score_breakdown": {
-        "react": 25,
-        "typescript": 10,
-        "location": 20,
-        "fresh": 15,
-        "senior_ic": 5
-      },
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "linkedin-4505947498",
@@ -77,8 +45,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-23",
-      "age_days": 4,
-      "date_found": "2026-12-27",
+      "age_days": 5,
+      "date_found": "2026-12-28",
       "score": 100,
       "score_breakdown": {
         "react": 25,
@@ -104,8 +72,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-22",
-      "age_days": 5,
-      "date_found": "2026-12-27",
+      "age_days": 6,
+      "date_found": "2026-12-28",
       "score": 100,
       "score_breakdown": {
         "react": 25,
@@ -154,8 +122,8 @@
       "salary": "$170k - $200k",
       "description_excerpt": "<p class=\"h1\" dir=\"ltr\" style=\"line-height: 1.38; background-color: #ffffff; margin-top: 24pt; margin-bottom: 0pt; padding: 0pt 0pt 6pt 0pt;\"><span style=\"color: #000000; font-weight: bold; white-space-collapse: preserve;\">About Mitre Media</span></p>\n<p dir=\"ltr\" style=\"line-height: 1.38; background-color: #ffffff; margin-top: 0pt; margin-bottom: 0pt; padding: 0pt 0pt 18pt 0pt;\"><span style=\"color: #000000; background-color: transparent; font-weight: 400; font-style: normal; font-variant: norma",
       "date_posted": "2026-12-14",
-      "age_days": 13,
-      "date_found": "2026-12-27",
+      "age_days": 14,
+      "date_found": "2026-12-28",
       "score": 95,
       "score_breakdown": {
         "react": 25,
@@ -163,31 +131,6 @@
         "fresh": 5,
         "ai": 10,
         "salary": 5
-      },
-      "is_new": false
-    },
-    {
-      "id": "linkedin-4492694644",
-      "name": "ETIC, Full Stack Developer (Python+React) - Senior Associate",
-      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
-      "url": "https://eg.linkedin.com/jobs/view/etic-full-stack-developer-python+react-senior-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4492694644",
-      "source": "LinkedIn",
-      "location": "Cairo, Cairo, Egypt",
-      "workplace": "On-site",
-      "job_type": "",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "2026-12-15",
-      "age_days": 12,
-      "date_found": "2026-12-27",
-      "score": 85,
-      "score_breakdown": {
-        "react": 25,
-        "location": 20,
-        "fresh": 5,
-        "senior_ic": 5
       },
       "is_new": false
     },
@@ -205,8 +148,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-16",
-      "age_days": 11,
-      "date_found": "2026-12-27",
+      "age_days": 12,
+      "date_found": "2026-12-28",
       "score": 85,
       "score_breakdown": {
         "react": 25,
@@ -230,37 +173,13 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-16",
-      "age_days": 11,
-      "date_found": "2026-12-27",
+      "age_days": 12,
+      "date_found": "2026-12-28",
       "score": 70,
       "score_breakdown": {
         "location": 20,
         "fresh": 5,
         "ai": 10,
-        "senior_ic": 5
-      },
-      "is_new": false
-    },
-    {
-      "id": "linkedin-4504591566",
-      "name": "Senior ServiceNow Front-End / UI Builder Developer",
-      "company": "Valleysoft | Center of Excellence",
-      "url": "https://eg.linkedin.com/jobs/view/senior-servicenow-front-end-ui-builder-developer-at-valleysoft-center-of-excellence-4504591566",
-      "source": "LinkedIn",
-      "location": "Cairo, Cairo, Egypt",
-      "workplace": "On-site",
-      "job_type": "",
-      "experience_years": "",
-      "skills": [],
-      "salary": "",
-      "description_excerpt": "",
-      "date_posted": "2026-12-20",
-      "age_days": 7,
-      "date_found": "2026-12-27",
-      "score": 65,
-      "score_breakdown": {
-        "location": 20,
-        "fresh": 10,
         "senior_ic": 5
       },
       "is_new": false
@@ -279,8 +198,8 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-22",
-      "age_days": 5,
-      "date_found": "2026-12-27",
+      "age_days": 6,
+      "date_found": "2026-12-28",
       "score": 60,
       "score_breakdown": {
         "location": 20,
@@ -302,12 +221,34 @@
       "salary": "",
       "description_excerpt": "",
       "date_posted": "2026-12-21",
-      "age_days": 6,
-      "date_found": "2026-12-27",
+      "age_days": 7,
+      "date_found": "2026-12-28",
       "score": 60,
       "score_breakdown": {
         "location": 20,
         "fresh": 10
+      },
+      "is_new": false
+    },
+    {
+      "id": "vuejobs-3343100543",
+      "name": "Front End DeveloperClark OutsourcingAngeles City, PhilippinesVue-firstNuxt.jsFrontendremotefull-timemid-level1 month ago",
+      "company": "Logo of Clark Outsourcing",
+      "url": "https://vuejobs.com/jobs/clark-outsourcing-front-end-developer",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-28",
+      "score": 30,
+      "score_breakdown": {
+        "location": 20,
+        "vue_only": -20
       },
       "is_new": false
     }
