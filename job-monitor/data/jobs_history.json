@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28T07:54:16.938272+00:00",
-  "total_unique": 727,
+  "last_updated": "2026-12-29T07:58:58.947972+00:00",
+  "total_unique": 729,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -20088,6 +20088,61 @@
       "score": 100,
       "score_breakdown": {
         "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-172958",
+      "name": "Front End Accessibility Engineer",
+      "company": "Oddball",
+      "url": "https://jobicy.com/jobs/172958-front-end-accessibility-engineer",
+      "source": "Jobicy",
+      "location": "USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people by&hellip;",
+      "date_posted": "2026-12-29",
+      "age_days": 0,
+      "date_found": "2026-12-29",
+      "score": 75,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-172853",
+      "name": "Senior Frontend Software Engineer | Fraud Services",
+      "company": "Wellhub",
+      "url": "https://jobicy.com/jobs/172853-senior-frontend-software-engineer-fraud-services",
+      "source": "Jobicy",
+      "location": "Brazil",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Part-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re&hellip;",
+      "date_posted": "2026-12-28",
+      "age_days": 1,
+      "date_found": "2026-12-29",
+      "score": 80,
+      "score_breakdown": {
         "typescript": 10,
         "location": 20,
         "fresh": 15,
