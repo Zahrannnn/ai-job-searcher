@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T07:58:58.947972+00:00",
-  "total_unique": 729,
+  "last_updated": "2026-12-30T07:45:43.580697+00:00",
+  "total_unique": 735,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -20146,6 +20146,173 @@
         "typescript": 10,
         "location": 20,
         "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-173309",
+      "name": "Senior Full Stack Product Engineer (TypeScript)",
+      "company": "Maze",
+      "url": "https://jobicy.com/jobs/173309-senior-full-stack-product-engineer-typescript-2",
+      "source": "Jobicy",
+      "location": "Canada,  Netherlands,  Portugal,  Spain,  UK",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "About Maze Maze is the user research platform that helps companies build the right products faster by making user insights available at the speed of product development. In most companies, research demand far exceeds supply. Time, cost, and lack of access to expertise hold teams back. In today’s AI-powered world, anyone can build a product&hellip;",
+      "date_posted": "2026-12-30",
+      "age_days": 0,
+      "date_found": "2026-12-30",
+      "score": 80,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-173306",
+      "name": "Software Engineer, Modeling and Simulation",
+      "company": "Kairos Power",
+      "url": "https://jobicy.com/jobs/173306-software-engineer-modeling-and-simulation",
+      "source": "Jobicy",
+      "location": "USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through the commercialization of the fluoride-salt-cooled, high-temperature reactor (FHR) that can&hellip;",
+      "date_posted": "2026-12-30",
+      "age_days": 0,
+      "date_found": "2026-12-30",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15,
+        "founding": 10
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-173302",
+      "name": "Senior Structural FEA Engineer",
+      "company": "Kairos Power",
+      "url": "https://jobicy.com/jobs/173302-senior-structural-fea-engineer",
+      "source": "Jobicy",
+      "location": "USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through the commercialization of the fluoride-salt-cooled, high-temperature reactor (FHR) that can&hellip;",
+      "date_posted": "2026-12-30",
+      "age_days": 0,
+      "date_found": "2026-12-30",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15,
+        "founding": 10,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-173277",
+      "name": "Frontend Engineer, Ads",
+      "company": "Reddit",
+      "url": "https://jobicy.com/jobs/173277-frontend-engineer-ads-2",
+      "source": "Jobicy",
+      "location": "USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Any",
+      "skills": [
+        "Software Engineering",
+        "Contract"
+      ],
+      "salary": "",
+      "description_excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit&hellip;",
+      "date_posted": "2026-12-29",
+      "age_days": 1,
+      "date_found": "2026-12-30",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-173263",
+      "name": "Senior Full Stack Product Software Engineer",
+      "company": "Dropbox",
+      "url": "https://jobicy.com/jobs/173263-senior-full-stack-product-software-engineer",
+      "source": "Jobicy",
+      "location": "Mexico",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Director",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Role Description As a Full Stack Engineer at Dropbox, you will help design and develop the seamless, scalable, and user-friendly experiences Dropbox users depend on. You will take ownership of key product areas, delivering end-to-end solutions that combine front-end user interfaces with robust back-end systems. You will play a leadership role in designing scalable architectures&hellip;",
+      "date_posted": "2026-12-29",
+      "age_days": 1,
+      "date_found": "2026-12-30",
+      "score": 70,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-173221",
+      "name": "Senior Manager, Design Assurance",
+      "company": "Kairos Power",
+      "url": "https://jobicy.com/jobs/173221-senior-manager-design-assurance",
+      "source": "Jobicy",
+      "location": "USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "QA & Testing",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through the commercialization of the fluoride-salt-cooled, high-temperature reactor (FHR) that can&hellip;",
+      "date_posted": "2026-12-29",
+      "age_days": 1,
+      "date_found": "2026-12-30",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "location": 20,
+        "fresh": 15,
+        "founding": 10,
         "senior_ic": 5
       },
       "is_new": true
