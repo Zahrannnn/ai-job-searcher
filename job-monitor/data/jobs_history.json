@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T07:45:43.580697+00:00",
-  "total_unique": 735,
+  "last_updated": "2026-12-31T07:48:18.834783+00:00",
+  "total_unique": 740,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -20314,6 +20314,129 @@
         "fresh": 15,
         "founding": 10,
         "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-173604",
+      "name": "Senior Software Engineer, Back-End Focus",
+      "company": "Kin Insurance",
+      "url": "https://jobicy.com/jobs/173604-senior-software-engineer-back-end-focus",
+      "source": "Jobicy",
+      "location": "USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Quick Summary Build scalable Ruby and Typescript applications that power Kin’s insurance platform. Solve complex problems, mentor engineers, and ship high-impact features in a fast-moving environment. At this time, we are unable to sponsor employment visas for this role. Who we are Kin makes life simpler, more affordable, and better for homeowners — especially in&hellip;",
+      "date_posted": "2026-12-30",
+      "age_days": 1,
+      "date_found": "2026-12-31",
+      "score": 80,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-173599",
+      "name": "Software Engineer, Back-End Focus",
+      "company": "Kin Insurance",
+      "url": "https://jobicy.com/jobs/173599-software-engineer-back-end-focus",
+      "source": "Jobicy",
+      "location": "Canada,  USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Any",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "Quick Summary Build scalable Ruby and Typescript applications that power Kin’s insurance platform. Solve complex problems, mentor engineers, and ship high-impact features in a fast-moving environment. At this time, we are unable to sponsor employment visas for this role. Who We Are Kin makes life simpler, more affordable, and better for homeowners — especially in&hellip;",
+      "date_posted": "2026-12-30",
+      "age_days": 1,
+      "date_found": "2026-12-31",
+      "score": 75,
+      "score_breakdown": {
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-2889694964",
+      "name": "Senior Front-End DeveloperZaelabGuadalajara, MexicoVue-plusFrontendremotefull-timesenior10 days ago",
+      "company": "Logo of Zaelab",
+      "url": "https://vuejobs.com/jobs/zaelab-senior-front-end-developer",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-31",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-1271996855",
+      "name": "Frontend (Vue.js) DeveloperCompany hiddenVue-firstFrontendremotepart-timecontractPLN 95/hr3 days agoPRO only",
+      "company": "",
+      "url": "https://vuejobs.com/jobs/ithouse-frontend-vue-js-developer",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2026-12-31",
+      "score": 30,
+      "score_breakdown": {
+        "location": 20,
+        "vue_only": -20
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4506582293",
+      "name": "Frontend Developer",
+      "company": "Axis",
+      "url": "https://eg.linkedin.com/jobs/view/frontend-developer-at-axis-4506582293",
+      "source": "LinkedIn",
+      "location": "Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-30",
+      "age_days": 1,
+      "date_found": "2026-12-31",
+      "score": 65,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15
       },
       "is_new": true
     }

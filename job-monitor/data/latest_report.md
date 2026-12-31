@@ -1,60 +1,31 @@
 # Job Monitor Report
 
-- **Last run:** 2026-12-30T07:45:43.575501+00:00
+- **Last run:** 2026-12-31T07:48:18.828737+00:00
 - **Total items found:** 8
-- **New since last run:** 6
-- **Alert threshold (score ≥ 70):** 7 items
+- **New since last run:** 5
+- **Alert threshold (score ≥ 70):** 2 items
 
-## Top 7 matches (score ≥ 70)
+## Top 2 matches (score ≥ 70)
 
-### Software Engineer, Modeling and Simulation @ Kairos Power
-- **Score:** 100/100 — **USA** (0d ago) — Remote
+### Senior Software Engineer, Back-End Focus @ Kin Insurance
+- **Score:** 80/100 — **USA** (1d ago) — Remote
 - **Source:** Jobicy
 - **Skills:** Software Engineering, Full-Time
-- **Apply:** https://jobicy.com/jobs/173306-software-engineer-modeling-and-simulation
-- **Score breakdown:** react=+25, location=+20, fresh=+15, founding=+10
-
-### Senior Structural FEA Engineer @ Kairos Power
-- **Score:** 100/100 — **USA** (0d ago) — Remote
-- **Source:** Jobicy
-- **Skills:** Software Engineering, Full-Time
-- **Apply:** https://jobicy.com/jobs/173302-senior-structural-fea-engineer
-- **Score breakdown:** react=+25, location=+20, fresh=+15, founding=+10, senior_ic=+5
-
-### Senior Manager, Design Assurance @ Kairos Power
-- **Score:** 100/100 — **USA** (1d ago) — Remote
-- **Source:** Jobicy
-- **Skills:** QA & Testing, Full-Time
-- **Apply:** https://jobicy.com/jobs/173221-senior-manager-design-assurance
-- **Score breakdown:** react=+25, location=+20, fresh=+15, founding=+10, senior_ic=+5
-
-### Senior React Native Engineer (Mobile Engineer) @ Zeal
-- **Score:** 85/100 — **Cairo, Cairo, Egypt** (14d ago) — On-site
-- **Source:** LinkedIn
-- **Apply:** https://eg.linkedin.com/jobs/view/senior-react-native-engineer-mobile-engineer-at-zeal-4397729853
-- **Score breakdown:** react=+25, location=+20, fresh=+5, senior_ic=+5
-
-### Senior Full Stack Product Engineer (TypeScript) @ Maze
-- **Score:** 80/100 — **Canada,  Netherlands,  Portugal,  Spain,  UK** (0d ago) — Remote
-- **Source:** Jobicy
-- **Skills:** Software Engineering, Full-Time
-- **Apply:** https://jobicy.com/jobs/173309-senior-full-stack-product-engineer-typescript-2
+- **Apply:** https://jobicy.com/jobs/173604-senior-software-engineer-back-end-focus
 - **Score breakdown:** typescript=+10, location=+20, fresh=+15, senior_ic=+5
 
-### Front End Accessibility Engineer @ Oddball
-- **Score:** 75/100 — **USA** (1d ago) — Remote
+### Software Engineer, Back-End Focus @ Kin Insurance
+- **Score:** 75/100 — **Canada,  USA** (1d ago) — Remote
 - **Source:** Jobicy
 - **Skills:** Software Engineering, Full-Time
-- **Apply:** https://jobicy.com/jobs/172958-front-end-accessibility-engineer
+- **Apply:** https://jobicy.com/jobs/173599-software-engineer-back-end-focus
 - **Score breakdown:** typescript=+10, location=+20, fresh=+15
 
-### Senior Full Stack Product Software Engineer @ Dropbox
-- **Score:** 70/100 — **Mexico** (1d ago) — Remote
-- **Source:** Jobicy
-- **Skills:** Software Engineering, Full-Time
-- **Apply:** https://jobicy.com/jobs/173263-senior-full-stack-product-software-engineer
-- **Score breakdown:** location=+20, fresh=+15, senior_ic=+5
+## Below threshold (next 6)
 
-## Below threshold (next 1)
-
-- **65/100** — Frontend Engineer, Ads @ Reddit (USA) — https://jobicy.com/jobs/173277-frontend-engineer-ads-2
+- **65/100** — Frontend Developer @ Axis (Cairo, Cairo, Egypt) — https://eg.linkedin.com/jobs/view/frontend-developer-at-axis-4506582293
+- **60/100** — Senior ServiceNow Front-End / UI Builder Developer @ Valleysoft | Center of Excellence (Cairo, Cairo, Egypt) — https://eg.linkedin.com/jobs/view/senior-servicenow-front-end-ui-builder-developer-at-valleysoft-center-of-excellence-4504591566
+- **55/100** — Deloitte Innovation Hub I Frontend Developer Senior Technical lead, Cairo, Egypt @ Deloitte (Cairo, Cairo, Egypt) — https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-frontend-developer-senior-technical-lead-cairo-egypt-at-deloitte-4496731068
+- **55/100** — Staff Software Engineer - Frontend @ Procore Technologies (Cairo, Cairo, Egypt) — https://eg.linkedin.com/jobs/view/staff-software-engineer-frontend-at-procore-technologies-4504584689
+- **35/100** — Senior Front-End DeveloperZaelabGuadalajara, MexicoVue-plusFrontendremotefull-timesenior10 days ago @ Logo of Zaelab (remote) — https://vuejobs.com/jobs/zaelab-senior-front-end-developer
+- **30/100** — Frontend (Vue.js) DeveloperCompany hiddenVue-firstFrontendremotepart-timecontractPLN 95/hr3 days agoPRO only @  (remote) — https://vuejobs.com/jobs/ithouse-frontend-vue-js-developer
