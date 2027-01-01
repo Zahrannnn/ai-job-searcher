@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T07:48:18.834783+00:00",
-  "total_unique": 740,
+  "last_updated": "2027-01-01T07:59:01.897010+00:00",
+  "total_unique": 744,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -20437,6 +20437,113 @@
       "score_breakdown": {
         "location": 20,
         "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-typescript-rust-united-kingdom-79795",
+      "name": "Senior Software Engineer (Typescript / Rust)",
+      "company": "Reactive Markets",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/reactive-markets/senior-software-engineer-typescript-rust-united-kingdom-79795",
+      "source": "Arbeitnow",
+      "location": "Remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [
+        "Engineering"
+      ],
+      "salary": "",
+      "description_excerpt": "<h1><strong>Senior Software Engineer</strong></h1><p style=\"min-height:1.5em\"><strong>Remote (UK-based) | Full-Time</strong></p><h2></h2><h2><strong>About Us</strong></h2><p style=\"min-height:1.5em\">Reactive Markets is the <strong>2026 OTC Trading Platform of the Year</strong> (<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"http://Risk.net\"><u>Risk.net</u></a>). Our network handles over $75 billion in daily trading volumes across FX, Equities, and Cryptocurrency, connecting 60+ of t",
+      "date_posted": "2027-01-01",
+      "age_days": 0,
+      "date_found": "2027-01-01",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "typescript": 10,
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "himalayas-anyone-ai-2522987",
+      "name": "Full-Stack Developer (Germany)",
+      "company": "Anyone AI",
+      "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-germany?utm_source=api",
+      "source": "Himalayas",
+      "location": "Germany",
+      "workplace": "Remote",
+      "job_type": "Contractor",
+      "experience_years": "Mid-level",
+      "skills": [
+        "Full-Stack-Developer",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Front-End-Developer",
+        "Technical-Writer"
+      ],
+      "salary": "25-50 USD",
+      "description_excerpt": "Anyone AI is recruiting skilled software engineers who also speak German, to work on a project with a leading AI Lab.",
+      "date_posted": "2027-01-01",
+      "age_days": 0,
+      "date_found": "2027-01-01",
+      "score": 80,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "ai": 10,
+        "salary": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4507590152",
+      "name": "Front-End Developer (React / Next.js) – AI-Assisted Development",
+      "company": "SamTech ME Group",
+      "url": "https://eg.linkedin.com/jobs/view/front-end-developer-react-next-js-–-ai-assisted-development-at-samtech-me-group-4507590152",
+      "source": "LinkedIn",
+      "location": "New Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-31",
+      "age_days": 1,
+      "date_found": "2027-01-01",
+      "score": 100,
+      "score_breakdown": {
+        "react": 25,
+        "nextjs": 15,
+        "location": 20,
+        "fresh": 15
+      },
+      "is_new": true
+    },
+    {
+      "id": "linkedin-4507582643",
+      "name": "Senior Frontend Developer",
+      "company": "geidea",
+      "url": "https://eg.linkedin.com/jobs/view/senior-frontend-developer-at-geidea-4507582643",
+      "source": "LinkedIn",
+      "location": "New Cairo, Cairo, Egypt",
+      "workplace": "On-site",
+      "job_type": "",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "2026-12-31",
+      "age_days": 1,
+      "date_found": "2027-01-01",
+      "score": 70,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "senior_ic": 5
       },
       "is_new": true
     }
