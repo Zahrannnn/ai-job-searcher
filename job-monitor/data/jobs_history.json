@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T07:59:01.897010+00:00",
-  "total_unique": 744,
+  "last_updated": "2027-01-02T07:38:26.813532+00:00",
+  "total_unique": 746,
   "items": [
     {
       "id": "wuzzuf-141178",
@@ -20544,6 +20544,57 @@
         "location": 20,
         "fresh": 15,
         "senior_ic": 5
+      },
+      "is_new": true
+    },
+    {
+      "id": "jobicy-174192",
+      "name": "Principal Frontend Engineer",
+      "company": "ClickUp",
+      "url": "https://jobicy.com/jobs/174192-principal-frontend-engineer-2",
+      "source": "Jobicy",
+      "location": "USA",
+      "workplace": "Remote",
+      "job_type": "",
+      "experience_years": "Senior",
+      "skills": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "salary": "",
+      "description_excerpt": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and&hellip;",
+      "date_posted": "2027-01-01",
+      "age_days": 1,
+      "date_found": "2027-01-02",
+      "score": 60,
+      "score_breakdown": {
+        "location": 20,
+        "fresh": 15,
+        "ai": 10,
+        "too_senior": -15
+      },
+      "is_new": true
+    },
+    {
+      "id": "vuejobs-953593535",
+      "name": "Vue.js Front-End EngineerCompany hiddenSpring Park, United StatesVue-firstFrontendremotefull-timesenior$115-165K/yr4 days agoPRO only",
+      "company": "Flag of United States",
+      "url": "https://vuejobs.com/jobs/bright-vision-technologies-vue-js-front-end-engineer-3",
+      "source": "VueJobs",
+      "location": "remote",
+      "workplace": "Remote",
+      "experience_years": "",
+      "skills": [],
+      "salary": "",
+      "description_excerpt": "",
+      "date_posted": "",
+      "age_days": null,
+      "date_found": "2027-01-02",
+      "score": 35,
+      "score_breakdown": {
+        "location": 20,
+        "senior_ic": 5,
+        "vue_only": -20
       },
       "is_new": true
     }
